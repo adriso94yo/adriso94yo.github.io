@@ -412,7 +412,13 @@
 
     // Certifications textarea
     const certArea = document.getElementById('certifications-textarea');
-    certArea.value = (cvData.certifications || []).join('\n');
+    if (certArea) {
+      certArea.value = (cvData.certifications || []).map(c => {
+        if (typeof c === 'string') return c;
+        if (c && c.url) return `${c.title || c.name || ''} | ${c.url}`;
+        return c.title || c.name || '';
+      }).join('\n');
+    }
   }
 
   // Populate Software & Skills
@@ -498,7 +504,15 @@
     // Certifications
     const certArea = document.getElementById('certifications-textarea');
     if (certArea) {
-      cvData.certifications = certArea.value.split('\n').map(l => l.trim()).filter(Boolean);
+      cvData.certifications = certArea.value.split('\n').map(l => l.trim()).filter(Boolean).map(line => {
+        if (line.includes(' | ')) {
+          const parts = line.split(' | ');
+          const title = parts[0].trim();
+          const url = parts.slice(1).join(' | ').trim();
+          return { title, url };
+        }
+        return line;
+      });
     }
 
     // Software

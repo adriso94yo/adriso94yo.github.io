@@ -16,7 +16,7 @@
     "email": "adriso94yo@gmail.com",
     "phone": "+34 613 087 100",
     "location": "Madrid, Spain",
-    "linkedin": "https://www.linkedin.com/in/adriso94yo/",
+    "linkedin": "https://www.linkedin.com/in/adrian-sotolongo-rodr%C3%ADguez-344a32196/",
     "linkedinHandle": "@adriso94yo",
     "github": "https://github.com/adriso94yo",
     "portfolio": ""
@@ -269,16 +269,46 @@
     }
   ],
   "certifications": [
-    "Certificate of Participation in the 8th Edition of the INSPIRELI Awards 2023.",
-    "Cert Prep: Revit MEP Mechanical & Plumbing Certified Professional",
-    "BIM Management: Careers",
-    "Revit and Power BI: Data Analysis",
-    "Archicad: Revit Workflow",
-    "Revit: Parameters and formulas",
-    "Revit: Introduction to Dynamo for Revit",
-    "Certification Prep: Revit for Electrical Design Professionals",
-    "Basic MEP Systems Calculation and Design",
-    "Introduction to BIM Project Management"
+    {
+      "title": "Certificate of Participation in the 8th Edition of the INSPIRELI Awards 2023.",
+      "url": "https://lnkd.in/p/eCSeU3DR"
+    },
+    {
+      "title": "Cert Prep: Revit MEP Mechanical & Plumbing Certified Professional",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7294327193403297793/"
+    },
+    {
+      "title": "BIM Management: Careers",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7278845369109610497/"
+    },
+    {
+      "title": "Revit and Power BI: Data Analysis",
+      "url": "https://lnkd.in/p/etM2pDjN"
+    },
+    {
+      "title": "Archicad: Revit Workflow",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7088116347187998720/"
+    },
+    {
+      "title": "Revit: Parameters and formulas",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7297668306528878592/"
+    },
+    {
+      "title": "Revit: Introduction to Dynamo for Revit",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7418774250435649536/"
+    },
+    {
+      "title": "Certification Prep: Revit for Electrical Design Professionals",
+      "url": "https://lnkd.in/p/eVtPwhQv"
+    },
+    {
+      "title": "Basic MEP Systems Calculation and Design",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7423818481177059328/"
+    },
+    {
+      "title": "Introduction to BIM Project Management",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7481068586984448000/"
+    }
   ],
   "collaborations": [
     {
