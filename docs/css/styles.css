@@ -795,6 +795,7 @@ a {
   font-size: 12.5px;
   color: var(--text-body);
   line-height: 1.45;
+  text-decoration: none;
   transition: all 0.2s ease;
 }
 
@@ -802,6 +803,40 @@ a {
   border-color: var(--accent-amber);
   background-color: var(--bg-surface-elevated);
   transform: translateX(3px);
+}
+
+.cert-card-link {
+  cursor: pointer;
+}
+
+.cert-card-link:hover {
+  color: var(--text-main);
+  box-shadow: 0 4px 16px rgba(217, 159, 68, 0.08);
+}
+
+.cert-title {
+  flex: 1;
+  transition: color 0.2s ease;
+}
+
+.cert-card-link:hover .cert-title {
+  color: var(--text-main);
+}
+
+.cert-link-icon {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+  opacity: 0.5;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.cert-card-link:hover .cert-link-icon {
+  color: var(--accent-amber);
+  opacity: 1;
+  transform: translate(2px, -2px);
 }
 
 .cert-badge-dot {
@@ -1152,8 +1187,32 @@ a {
     transform: translateX(-50%) translateY(-2px);
   }
   .content-dual-track {
-    grid-template-columns: 1fr;
-    gap: 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .side-column,
+  .main-column {
+    display: contents;
+  }
+  #formacion {
+    order: 1;
+  }
+  #experiencia {
+    order: 2;
+  }
+  #competencias {
+    order: 3;
+  }
+  #certificaciones {
+    order: 4;
+  }
+  #idiomas {
+    order: 5;
+  }
+  #proyectos {
+    order: 6;
+    margin-bottom: 0;
   }
   .metrics-bento-grid {
     grid-template-columns: 1fr;

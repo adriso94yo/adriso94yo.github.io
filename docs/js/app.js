@@ -196,12 +196,27 @@
     if (!container) return;
     const list = cvData.certifications || [];
 
-    container.innerHTML = list.map(cert => `
-      <div class="cert-card-row">
-        <span class="cert-badge-dot">✦</span>
-        <span>${esc(cert)}</span>
-      </div>
-    `).join('');
+    container.innerHTML = list.map(cert => {
+      const title = typeof cert === 'string' ? cert : (cert.title || cert.name || '');
+      const url = typeof cert === 'object' && cert ? cert.url : null;
+
+      if (url) {
+        return `
+          <a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="cert-card-row cert-card-link">
+            <span class="cert-badge-dot">✦</span>
+            <span class="cert-title">${esc(title)}</span>
+            <span class="cert-link-icon" aria-hidden="true">↗</span>
+          </a>
+        `;
+      }
+
+      return `
+        <div class="cert-card-row">
+          <span class="cert-badge-dot">✦</span>
+          <span class="cert-title">${esc(title)}</span>
+        </div>
+      `;
+    }).join('');
   }
 
   function renderLanguages() {
