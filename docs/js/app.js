@@ -62,6 +62,7 @@
 
   let cvData = null;
   let currentLang = 'es';
+  let currentTheme = 'dark';
   let revealObserver = null;
 
   // Escape HTML helper
@@ -392,9 +393,37 @@
     render();
   }
 
+  // Detect theme preference
+  function detectTheme() {
+    const saved = localStorage.getItem('asr_cv_theme');
+    if (saved === 'dark' || saved === 'light') return saved;
+    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+      return 'light';
+    }
+    return 'dark';
+  }
+
+  // Apply theme
+  function applyTheme(theme) {
+    if (theme !== 'dark' && theme !== 'light') return;
+    currentTheme = theme;
+    if (theme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+    localStorage.setItem('asr_cv_theme', theme);
+
+    // Update active state in toggle buttons
+    document.getElementById('btn-theme-dark')?.classList.toggle('active', theme === 'dark');
+    document.getElementById('btn-theme-light')?.classList.toggle('active', theme === 'light');
+  }
+
   // Bootstrap application
   async function init() {
     currentLang = detectLanguage();
+    currentTheme = detectTheme();
+    applyTheme(currentTheme);
 
     // Set current year
     const yearEl = document.getElementById('current-year');
@@ -403,6 +432,19 @@
     // Event listeners: Language
     document.getElementById('btn-lang-es')?.addEventListener('click', () => switchLang('es'));
     document.getElementById('btn-lang-en')?.addEventListener('click', () => switchLang('en'));
+
+    // Event listeners: Theme
+    document.getElementById('btn-theme-dark')?.addEventListener('click', () => applyTheme('dark'));
+    document.getElementById('btn-theme-light')?.addEventListener('click', () => applyTheme('light'));
+
+    // Listen to system theme preference changes if user hasn't explicitly set one
+    if (window.matchMedia) {
+      window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
+        if (!localStorage.getItem('asr_cv_theme')) {
+          applyTheme(e.matches ? 'light' : 'dark');
+        }
+      });
+    }
 
     // Initialize Spotlight & Scroll animations
     initSpotlightEffect();
