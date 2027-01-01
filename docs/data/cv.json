@@ -374,8 +374,12 @@
       "es": "AutoLISP"
     },
     {
-      "en": "AI (Gemini, NotebookLM)",
-      "es": "IA (Gemini, NotebookLM)"
+      "en": "AI / LLMs (Gemini, Claude, ChatGPT, NotebookLM)",
+      "es": "IA / LLM (Gemini, Claude, ChatGPT, NotebookLM)"
+    },
+    {
+      "en": "Agentic AI (Antigravity, Claude Code, Codex)",
+      "es": "IA agéntica (Antigravity, Claude Code, Codex)"
     },
     {
       "en": "HTML5 / CSS / JS",
@@ -443,7 +447,7 @@
         ]
       },
       "specialties": "HVAC, FP, PLB, SAN, ELEC, VENT, POOL",
-      "tools": "Revit, Dynamo, AutoCAD, EasyDuct, ACC, Autodesk Forma, BimVision, Presto (Cost-it), Google Suite, Gemini, NotebookLM, Antigravity"
+      "tools": "Revit, Dynamo, AutoCAD, EasyDuct, ACC, Autodesk Forma, BimVision, Presto (Cost-it), Google Suite, Gemini, Claude, ChatGPT, NotebookLM, Antigravity, Claude Code, Codex"
     },
     {
       "id": "exp-2",
