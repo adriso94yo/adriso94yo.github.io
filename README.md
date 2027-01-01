@@ -47,6 +47,7 @@ La información de la web se edita en la página de Notion **CV y Portafolio · 
 
 - Los cambios hechos en `cv.json` a mano o con el editor local se pierden en la siguiente actualización. Haz los cambios en Notion.
 - No cambies los nombres de las columnas de Notion ni los valores de **Clave web**.
+- Cada texto tiene una columna por idioma. Si falta la traducción, la web muestra el texto en el otro idioma.
 - Los PDF no se generan desde Notion.
 - GitHub puede pausar las actualizaciones automáticas si el repositorio pasa 60 días sin actividad. Se reactivan en la pestaña **Actions**.
 

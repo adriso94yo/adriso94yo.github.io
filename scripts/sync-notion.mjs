@@ -86,6 +86,9 @@ async function queryTable(name) {
 }
 
 const bilingual = (row, name) => ({ en: row[`${name} (EN)`], es: row[`${name} (ES)`] });
+// Columnas en inglés con una columna "(ES)" opcional, o al revés. Si falta la traducción, se usa el original.
+const withSpanish = (row, name) => ({ en: row[name], es: row[`${name} (ES)`] || row[name] });
+const withEnglish = (row, name) => ({ en: row[`${name} (EN)`] || row[name], es: row[name] });
 const paragraphs = text => text.split('\n').map(p => p.trim()).filter(Boolean);
 
 // Los enlaces de archivos de Notion caducan en una hora, así que las imágenes se copian al repositorio.
@@ -125,7 +128,7 @@ async function buildProjects(rows) {
       title: bilingual(row, 'Proyecto'),
       type: row.Tipo,
       client: row['Cliente o empresa'],
-      location: row.Lugar,
+      location: withEnglish(row, 'Lugar'),
       year: row['Año'],
       role: bilingual(row, 'Mi papel'),
       description: bilingual(row, 'Descripción'),
@@ -155,9 +158,14 @@ async function main() {
 
   const links = rows.links
     .filter(row => row.Enlace && CONTACT_TYPES.includes(row.Tipo))
-    .map(row => ({ label: row['Texto visible'] || row.Nombre, url: row.Enlace }));
+    .map(row => ({
+      label: row['Texto visible'] ? withEnglish(row, 'Texto visible') : row.Nombre,
+      url: row.Enlace
+    }));
   const linkStarting = prefix => links.find(l => l.url.startsWith(prefix));
-  const skills = rows.skills.filter(row => row.Tipo === 'Competencia');
+  const namesOf = type => rows.skills
+    .filter(row => row.Tipo === type)
+    .map(row => withSpanish(row, 'Nombre'));
   const { projects, unused } = await buildProjects(rows.projects);
 
   const cv = {
@@ -167,7 +175,7 @@ async function main() {
       headline: texts['profile.headline'],
       summary: texts['profile.summary'],
       email: linkStarting('mailto:')?.url.slice('mailto:'.length) ?? '',
-      phone: linkStarting('tel:')?.label ?? '',
+      phone: linkStarting('tel:')?.label.es ?? '',
       location: texts['profile.location']?.en ?? '',
       linkedin: links.find(l => l.url.includes('linkedin.com/'))?.url ?? '',
       linkedinHandle: current.profile.linkedinHandle,
@@ -180,9 +188,8 @@ async function main() {
       .map(row => ({ en: row.English, es: row['Español'] })),
     links,
     files: current.files,
-    skills: skills.map(row => row.Nombre),
-    skills_es: skills.map(row => row['Nombre (ES)'] || row.Nombre),
-    software: rows.skills.filter(row => row.Tipo === 'Software').map(row => row.Nombre),
+    skills: namesOf('Competencia'),
+    software: namesOf('Software'),
     languages: {
       en: rows.languages.map(row => ({ name: row['Idioma (EN)'], level: row['Nivel (EN)'] })),
       es: rows.languages.map(row => ({ name: row['Idioma (ES)'], level: row['Nivel (ES)'] }))
@@ -191,7 +198,7 @@ async function main() {
       id: row['ID web'] || row.id,
       company: row.Empresa,
       role: bilingual(row, 'Puesto'),
-      place: row.Lugar,
+      place: withSpanish(row, 'Lugar'),
       period: bilingual(row, 'Periodo'),
       current: row.Actual,
       paragraphs: {
@@ -204,14 +211,17 @@ async function main() {
     education: rows.education.map(row => ({
       id: row['ID web'] || row.id,
       title: bilingual(row, 'Título'),
-      school: row.Centro,
+      school: withSpanish(row, 'Centro'),
       period: bilingual(row, 'Periodo')
     })),
-    certifications: rows.certifications.map(row => ({ title: row['Certificación'], url: row.Enlace })),
+    certifications: rows.certifications.map(row => ({
+      title: withSpanish(row, 'Certificación'),
+      url: row.Enlace
+    })),
     collaborations: rows.collaborations.map(row => ({
       partner: row.Empresa,
-      project: row.Proyecto,
-      location: row.Lugar
+      project: withSpanish(row, 'Proyecto'),
+      location: withSpanish(row, 'Lugar')
     })),
     projects,
     icons: current.icons
