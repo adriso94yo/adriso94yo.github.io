@@ -101,7 +101,7 @@ python -m http.server 8000 --bind 127.0.0.1
 El botón **Descargar PDF** crea el CV en el navegador en el momento de pulsarlo, en el idioma elegido y con los datos publicados en `cv.json`. El resultado tiene texto seleccionable, todos los enlaces activos y un enlace y un QR al CV digital.
 
 - El diseño está en `docs/js/cv-pdf.js`. Usa [pdfmake](https://pdfmake.org) 0.3.17 (`docs/vendor/`) y las fuentes de la web (`docs/fonts/`), que solo se cargan al pulsar el botón.
-- Las columnas **Logros (ES)** y **Logros (EN)** de la tabla Experiencia de Notion admiten un logro por línea. Salen en negrita en la web y en el PDF.
+- Las columnas **Logros (ES)** y **Logros (EN)** de la tabla Experiencia de Notion admiten un logro por línea. Salen al principio de cada puesto en la web y en el PDF.
 - Un cambio en Notion llega al PDF cuando llega a la web: con la siguiente lectura o con **Run workflow**.
 - Si cambia la dirección de la web, hay que actualizar `WEB` en `docs/js/cv-pdf.js`.
 
