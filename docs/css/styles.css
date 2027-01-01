@@ -452,12 +452,6 @@ a {
   text-transform: uppercase;
 }
 
-.hero-spec-mep {
-  font-family: var(--font-mono);
-  font-size: 1.1rem;
-  color: var(--text-muted);
-}
-
 .hero-headline-sub {
   font-family: var(--font-mono);
   font-size: 13px;

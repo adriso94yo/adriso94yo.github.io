@@ -6,12 +6,12 @@
       "es": "Arquitecto | Coordinación BIM MEP y desarrollo de herramientas BIM"
     },
     "headline": {
-      "en": "ISO 19650 | Revit & ACC | BIM & CAD Automation with Dynamo and LISP",
-      "es": "ISO 19650 | Revit y ACC | Automatización BIM y CAD con Dynamo y LISP"
+      "en": "ISO 19650 | Revit & ACC | BIM & CAD Automation with Dynamo and LISP | AI Applied to BIM",
+      "es": "ISO 19650 | Revit y ACC | Automatización BIM y CAD con Dynamo y LISP | IA aplicada a BIM"
     },
     "summary": {
-      "en": "Architect specialized in interdisciplinary MEP/ARC BIM coordination and modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in the technical coordination of building disciplines, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
-      "es": "Arquitecto especializado en coordinación y modelado BIM interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en coordinación técnica de especialidades, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
+      "en": "Architect specialized in interdisciplinary MEP/ARC BIM coordination and modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in the technical coordination of building disciplines, clash detection, and ISO 19650 workflows. I develop automations with Dynamo and LISP and use large language models (LLMs) and agentic AI to build my own tools and streamline engineering and architectural processes.",
+      "es": "Arquitecto especializado en coordinación y modelado BIM interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en coordinación técnica de especialidades, detección de interferencias y flujos de trabajo según ISO 19650. Desarrollo automatizaciones con Dynamo y LISP y utilizo modelos de lenguaje (LLM) e IA agéntica para crear herramientas propias y agilizar procesos de ingeniería y arquitectura."
     },
     "email": "adriso94yo@gmail.com",
     "phone": "+34 613 087 100",
@@ -31,12 +31,12 @@
       "es": "Arquitecto | Coordinación BIM MEP y desarrollo de herramientas BIM"
     },
     "profile.headline": {
-      "en": "ISO 19650 | Revit & ACC | BIM & CAD Automation with Dynamo and LISP",
-      "es": "ISO 19650 | Revit y ACC | Automatización BIM y CAD con Dynamo y LISP"
+      "en": "ISO 19650 | Revit & ACC | BIM & CAD Automation with Dynamo and LISP | AI Applied to BIM",
+      "es": "ISO 19650 | Revit y ACC | Automatización BIM y CAD con Dynamo y LISP | IA aplicada a BIM"
     },
     "profile.summary": {
-      "en": "Architect specialized in interdisciplinary MEP/ARC BIM coordination and modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in the technical coordination of building disciplines, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
-      "es": "Arquitecto especializado en coordinación y modelado BIM interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en coordinación técnica de especialidades, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
+      "en": "Architect specialized in interdisciplinary MEP/ARC BIM coordination and modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in the technical coordination of building disciplines, clash detection, and ISO 19650 workflows. I develop automations with Dynamo and LISP and use large language models (LLMs) and agentic AI to build my own tools and streamline engineering and architectural processes.",
+      "es": "Arquitecto especializado en coordinación y modelado BIM interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en coordinación técnica de especialidades, detección de interferencias y flujos de trabajo según ISO 19650. Desarrollo automatizaciones con Dynamo y LISP y utilizo modelos de lenguaje (LLM) e IA agéntica para crear herramientas propias y agilizar procesos de ingeniería y arquitectura."
     },
     "profile.location": {
       "en": "Madrid, Spain",
@@ -45,10 +45,6 @@
     "hero.available": {
       "en": "ACTIVE · MADRID / AVAILABLE FOR COMPLEX PROJECTS",
       "es": "ACTIVO · MADRID / DISPONIBLE PARA PROYECTOS SINGULARES"
-    },
-    "hero.spec": {
-      "en": "(MEP / ARC)",
-      "es": "(MEP / ARQ)"
     },
     "hero.profileTag": {
       "en": "00 / PROFESSIONAL STATEMENT",
