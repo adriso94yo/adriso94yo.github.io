@@ -48,7 +48,7 @@
     },
     "hero.spec": {
       "en": "(MEP / ARC)",
-      "es": "(MEP / ARC)"
+      "es": "(MEP / ARQ)"
     },
     "hero.profileTag": {
       "en": "00 / PROFESSIONAL STATEMENT",
@@ -63,31 +63,31 @@
       "es": "AÑOS DE TRAYECTORIA TÉCNICA"
     },
     "metrics.experience.desc": {
-      "en": "",
+      "en": "BIM modeling, interdisciplinary coordination, and management for design studios and construction companies.",
       "es": "Modelado, coordinación interdisciplinar y gestión BIM en estudios y constructoras."
     },
     "metrics.iso": {
       "en": "19650 WORKFLOWS",
-      "es": "19650 WORKFLOWS"
+      "es": "FLUJOS DE TRABAJO 19650"
     },
     "metrics.iso.desc": {
-      "en": "",
+      "en": "Process standardization, BEP, auditing, and document management in a CDE (ACC).",
       "es": "Estandarización de procesos, BEP, auditoría y gestión documental en CDE (ACC)."
     },
     "metrics.coordination": {
       "en": "CLASH DETECTION & COORDINATION",
-      "es": "COORDINACIÓN CLASH DETECTION"
+      "es": "COORDINACIÓN Y DETECCIÓN DE INTERFERENCIAS"
     },
     "metrics.coordination.desc": {
-      "en": "",
+      "en": "Clash resolution in critical infrastructure, data centers, and hospitals.",
       "es": "Resolución de interferencias en infraestructuras críticas, centros de datos y hospitales."
     },
     "metrics.auto": {
       "en": "DYNAMO · LISP · AI TOOLS",
-      "es": "DYNAMO · LISP · AI TOOLS"
+      "es": "DYNAMO · LISP · HERRAMIENTAS DE IA"
     },
     "metrics.auto.desc": {
-      "en": "",
+      "en": "Automation of repetitive tasks and integration of artificial intelligence tools.",
       "es": "Automatización de tareas repetitivas e integración de herramientas de inteligencia artificial."
     },
     "sections.education": {
@@ -95,7 +95,7 @@
       "es": "FORMACIÓN ACADÉMICA"
     },
     "sections.education.sub": {
-      "en": "",
+      "en": "UNIVERSITY DEGREES",
       "es": "TITULACIONES UNIVERSITARIAS"
     },
     "sections.experience": {
@@ -103,7 +103,7 @@
       "es": "EXPERIENCIA PROFESIONAL"
     },
     "sections.experience.sub": {
-      "en": "",
+      "en": "CAREER IN BIM COORDINATION, MEP MODELING, AND MANAGEMENT",
       "es": "TRAYECTORIA EN COORDINACIÓN BIM, MODELADO MEP Y DIRECCIÓN"
     },
     "sections.skills": {
@@ -111,7 +111,7 @@
       "es": "SOFTWARE & ECOSISTEMA BIM"
     },
     "sections.skills.sub": {
-      "en": "",
+      "en": "MODELING & AUTOMATION TECHNOLOGIES",
       "es": "TECNOLOGÍAS DE MODELADO & AUTOMATIZACIÓN"
     },
     "skills.competencies": {
@@ -123,7 +123,7 @@
       "es": "CERTIFICACIONES OFICIALES"
     },
     "sections.certifications.sub": {
-      "en": "",
+      "en": "ACCREDITATIONS AND SPECIALIZED COURSES",
       "es": "ACREDITACIONES Y CURSOS ESPECIALIZADOS"
     },
     "skills.languages": {
@@ -131,7 +131,7 @@
       "es": "IDIOMAS"
     },
     "sections.languages.sub": {
-      "en": "",
+      "en": "LANGUAGE PROFICIENCY",
       "es": "COMPETENCIA LINGÜÍSTICA"
     },
     "sections.collabs": {
@@ -139,7 +139,7 @@
       "es": "INFRAESTRUCTURAS & COLABORACIONES"
     },
     "sections.collabs.sub": {
-      "en": "",
+      "en": "LARGE-SCALE LANDMARK PROJECTS",
       "es": "PROYECTOS SINGULARES DE GRAN ESCALA"
     },
     "sections.projects": {
@@ -152,11 +152,11 @@
     },
     "footer.copyright": {
       "en": "© {año} · Personal Portfolio & Web CV",
-      "es": "© {año} · Personal Portfolio & Web CV"
+      "es": "© {año} · Portafolio personal y CV web"
     },
     "footer.hosting": {
       "en": "Hosted on GitHub Pages · Source data in cv.json",
-      "es": "Hosted on GitHub Pages · Source data in cv.json"
+      "es": "Alojado en GitHub Pages · Datos en cv.json"
     },
     "actions.downloadPdf": {
       "en": "Download PDF",
@@ -184,17 +184,17 @@
     },
     "page.title": {
       "en": "Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect",
-      "es": "Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect"
+      "es": "Adrian Sotolongo Rodríguez · Coordinador BIM Sénior y Arquitecto"
     },
     "page.description": {
-      "en": "",
+      "en": "Adrian Sotolongo Rodríguez — Architect and Senior BIM Coordinator (MEP/ARC). Specialist in Revit, Autodesk Construction Cloud (ACC), ISO 19650, and automation with Dynamo and LISP.",
       "es": "Adrian Sotolongo Rodríguez — Arquitecto y Coordinador BIM Sénior (MEP/ARQ). Especialista en Revit, Autodesk Construction Cloud (ACC), ISO 19650 y automatización con Dynamo y LISP."
     }
   },
   "marquee": [
     {
       "en": "REVIT MEP & ARCHITECTURE",
-      "es": "REVIT MEP & ARCHITECTURE"
+      "es": "REVIT MEP Y ARQUITECTURA"
     },
     {
       "en": "AUTODESK CONSTRUCTION CLOUD (ACC)",
@@ -202,44 +202,59 @@
     },
     {
       "en": "ISO 19650 COMPLIANCE",
-      "es": "ISO 19650 COMPLIANCE"
+      "es": "CONFORMIDAD CON ISO 19650"
     },
     {
       "en": "DYNAMO SCRIPTING & AUTOLISP",
-      "es": "DYNAMO SCRIPTING & AUTOLISP"
+      "es": "PROGRAMACIÓN EN DYNAMO Y AUTOLISP"
     },
     {
       "en": "CLASH DETECTION & COORDINATION",
-      "es": "CLASH DETECTION & COORDINATION"
+      "es": "COORDINACIÓN Y DETECCIÓN DE INTERFERENCIAS"
     },
     {
       "en": "DATA CENTERS & HEALTHCARE",
-      "es": "DATA CENTERS & HEALTHCARE"
+      "es": "CENTROS DE DATOS Y SECTOR SANITARIO"
     },
     {
       "en": "ROVI PHARMACEUTICAL PLANT",
-      "es": "ROVI PHARMACEUTICAL PLANT"
+      "es": "PLANTA FARMACÉUTICA ROVI"
     }
   ],
   "links": [
     {
-      "label": "+34 613 087 100",
+      "label": {
+        "en": "+34 613 087 100",
+        "es": "+34 613 087 100"
+      },
       "url": "tel:+34613087100"
     },
     {
-      "label": "adriso94yo@gmail.com",
+      "label": {
+        "en": "adriso94yo@gmail.com",
+        "es": "adriso94yo@gmail.com"
+      },
       "url": "mailto:adriso94yo@gmail.com"
     },
     {
-      "label": "LinkedIn",
+      "label": {
+        "en": "LinkedIn",
+        "es": "LinkedIn"
+      },
       "url": "https://www.linkedin.com/in/adrian-sotolongo-rodr%C3%ADguez-344a32196/"
     },
     {
-      "label": "Página Web",
+      "label": {
+        "en": "Website",
+        "es": "Página Web"
+      },
       "url": "https://adriso94yo.github.io"
     },
     {
-      "label": "GitHub",
+      "label": {
+        "en": "GitHub",
+        "es": "GitHub"
+      },
       "url": "https://github.com/adriso94yo"
     }
   ],
@@ -248,49 +263,124 @@
     "cv_es": "files/cv-es.pdf"
   },
   "skills": [
-    "Leadership",
-    "Teamwork",
-    "Clash Detection",
-    "ISO 19650 Workflows",
-    "Interdisciplinary Coordination",
-    "Dynamo Scripting",
-    "LISP Automation",
-    "Creative Problem Solving",
-    "Adaptable",
-    "Productive & Dedicated"
-  ],
-  "skills_es": [
-    "Leadership",
-    "Teamwork",
-    "Clash Detection",
-    "ISO 19650 Workflows",
-    "Interdisciplinary Coordination",
-    "Dynamo Scripting",
-    "LISP Automation",
-    "Creative Problem Solving",
-    "Adaptable",
-    "Productive & Dedicated"
+    {
+      "en": "Leadership",
+      "es": "Liderazgo"
+    },
+    {
+      "en": "Teamwork",
+      "es": "Trabajo en equipo"
+    },
+    {
+      "en": "Clash Detection",
+      "es": "Detección de interferencias"
+    },
+    {
+      "en": "ISO 19650 Workflows",
+      "es": "Flujos de trabajo ISO 19650"
+    },
+    {
+      "en": "Interdisciplinary Coordination",
+      "es": "Coordinación interdisciplinar"
+    },
+    {
+      "en": "Dynamo Scripting",
+      "es": "Programación en Dynamo"
+    },
+    {
+      "en": "LISP Automation",
+      "es": "Automatización con LISP"
+    },
+    {
+      "en": "Creative Problem Solving",
+      "es": "Resolución creativa de problemas"
+    },
+    {
+      "en": "Adaptable",
+      "es": "Capacidad de adaptación"
+    },
+    {
+      "en": "Productive & Dedicated",
+      "es": "Productividad y dedicación"
+    }
   ],
   "software": [
-    "Revit",
-    "Autodesk Construction Cloud (ACC)",
-    "AutoCAD",
-    "Dynamo",
-    "Navisworks",
-    "PyRevit",
-    "DiRoots",
-    "ArchiCAD",
-    "SketchUp",
-    "Rhino",
-    "Twinmotion",
-    "Cype MEP",
-    "Autodesk Forma",
-    "Presto (Cost-it)",
-    "QGIS",
-    "Python",
-    "AutoLISP",
-    "AI (Gemini, NotebookLM)",
-    "HTML5 / CSS / JS"
+    {
+      "en": "Revit",
+      "es": "Revit"
+    },
+    {
+      "en": "Autodesk Construction Cloud (ACC)",
+      "es": "Autodesk Construction Cloud (ACC)"
+    },
+    {
+      "en": "AutoCAD",
+      "es": "AutoCAD"
+    },
+    {
+      "en": "Dynamo",
+      "es": "Dynamo"
+    },
+    {
+      "en": "Navisworks",
+      "es": "Navisworks"
+    },
+    {
+      "en": "PyRevit",
+      "es": "PyRevit"
+    },
+    {
+      "en": "DiRoots",
+      "es": "DiRoots"
+    },
+    {
+      "en": "ArchiCAD",
+      "es": "ArchiCAD"
+    },
+    {
+      "en": "SketchUp",
+      "es": "SketchUp"
+    },
+    {
+      "en": "Rhino",
+      "es": "Rhino"
+    },
+    {
+      "en": "Twinmotion",
+      "es": "Twinmotion"
+    },
+    {
+      "en": "Cype MEP",
+      "es": "Cype MEP"
+    },
+    {
+      "en": "Autodesk Forma",
+      "es": "Autodesk Forma"
+    },
+    {
+      "en": "Presto (Cost-it)",
+      "es": "Presto (Cost-it)"
+    },
+    {
+      "en": "QGIS",
+      "es": "QGIS"
+    },
+    {
+      "en": "Python",
+      "es": "Python"
+    },
+    {
+      "en": "AutoLISP",
+      "es": "AutoLISP"
+    },
+    {
+      "en": "AI (Gemini, NotebookLM)",
+      "es": "IA (Gemini, NotebookLM)"
+    },
+    {
+      "en": "HTML5 / CSS / JS",
+      "es": "HTML5 / CSS / JS"
+    }
   ],
   "languages": {
     "en": [
@@ -322,7 +412,10 @@
         "en": "BIM Coordinator",
         "es": "Coordinador BIM"
       },
-      "place": "Madrid, Spain",
+      "place": {
+        "en": "Madrid, Spain",
+        "es": "Madrid, España"
+      },
       "period": {
         "en": "June 2025 – Present",
         "es": "Junio 2025 – Actualidad"
@@ -350,7 +443,10 @@
         "en": "CAD Architect",
         "es": "Arquitecto CAD"
       },
-      "place": "Freelance Collaborator (remote), Spain",
+      "place": {
+        "en": "Freelance Collaborator (remote), Spain",
+        "es": "Colaborador autónomo (remoto), España"
+      },
       "period": {
         "en": "January – February 2025",
         "es": "Enero – Febrero 2025"
@@ -374,7 +470,10 @@
         "en": "BIM/CAD Specialist",
         "es": "Especialista BIM/CAD"
       },
-      "place": "Madrid, Spain",
+      "place": {
+        "en": "Madrid, Spain",
+        "es": "Madrid, España"
+      },
       "period": {
         "en": "September 2024 – May 2025",
         "es": "Septiembre 2024 – Mayo 2025"
@@ -398,7 +497,10 @@
         "en": "BIM/CAD Modeler",
         "es": "Modelador BIM/CAD"
       },
-      "place": "Madrid, Spain",
+      "place": {
+        "en": "Madrid, Spain",
+        "es": "Madrid, España"
+      },
       "period": {
         "en": "February – July 2024",
         "es": "Febrero – Julio 2024"
@@ -422,7 +524,10 @@
         "en": "CAD Architect",
         "es": "Arquitecto CAD"
       },
-      "place": "Freelance Collaborator (remote), Spain",
+      "place": {
+        "en": "Freelance Collaborator (remote), Spain",
+        "es": "Colaborador autónomo (remoto), España"
+      },
       "period": {
         "en": "August – October 2023",
         "es": "Agosto – Octubre 2023"
@@ -446,7 +551,10 @@
         "en": "BIM/CAD Specialist & Site Manager Assistant",
         "es": "Especialista BIM/CAD y asistente de jefe de obra"
       },
-      "place": "Navarra, Spain",
+      "place": {
+        "en": "Navarra, Spain",
+        "es": "Navarra, España"
+      },
       "period": {
         "en": "Internship · May – July 2023",
         "es": "Prácticas · Mayo – Julio 2023"
@@ -470,7 +578,10 @@
         "en": "BIM/CAD Specialist & Design Architect",
         "es": "Especialista BIM/CAD y arquitecto proyectista"
       },
-      "place": "Havana, Cuba",
+      "place": {
+        "en": "Havana, Cuba",
+        "es": "La Habana, Cuba"
+      },
       "period": {
         "en": "2018 – 2022",
         "es": "2018 – 2022"
@@ -495,7 +606,10 @@
         "en": "Master's Degree in Research and Innovation in Architecture. Intervention in Heritage, Rehabilitation, and Regeneration",
         "es": "Máster en Investigación e Innovación en Arquitectura. Intervención en el Patrimonio, Rehabilitación y Regeneración"
       },
-      "school": "ETSAVA, University of Valladolid, Spain",
+      "school": {
+        "en": "ETSAVA, University of Valladolid, Spain",
+        "es": "ETSAVA, Universidad de Valladolid, España"
+      },
       "period": {
         "en": "September 2022 – June 2023",
         "es": "Septiembre 2022 – Junio 2023"
@@ -507,7 +621,10 @@
         "en": "Bachelor's Degree in Architecture",
         "es": "Grado en Arquitectura"
       },
-      "school": "Technological University of Havana (CUJAE), Cuba",
+      "school": {
+        "en": "Technological University of Havana (CUJAE), Cuba",
+        "es": "Universidad Tecnológica de La Habana (CUJAE), Cuba"
+      },
       "period": {
         "en": "June 2018",
         "es": "Junio 2018"
@@ -516,71 +633,131 @@
   ],
   "certifications": [
     {
-      "title": "Certificate of Participation in the 8th Edition of the INSPIRELI Awards 2023.",
+      "title": {
+        "en": "Certificate of Participation in the 8th Edition of the INSPIRELI Awards 2023.",
+        "es": "Certificado de participación en la 8.ª edición de los premios INSPIRELI Awards 2023."
+      },
       "url": "https://lnkd.in/p/eCSeU3DR"
     },
     {
-      "title": "Cert Prep: Revit MEP Mechanical & Plumbing Certified Professional",
+      "title": {
+        "en": "Cert Prep: Revit MEP Mechanical & Plumbing Certified Professional",
+        "es": "Preparación para la certificación: Revit MEP, mecánica y fontanería (Certified Professional)"
+      },
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7294327193403297793/"
     },
     {
-      "title": "BIM Management: Careers",
+      "title": {
+        "en": "BIM Management: Careers",
+        "es": "Gestión BIM: carreras profesionales"
+      },
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7278845369109610497/"
     },
     {
-      "title": "Revit and Power BI: Data Analysis",
+      "title": {
+        "en": "Revit and Power BI: Data Analysis",
+        "es": "Revit y Power BI: análisis de datos"
+      },
       "url": "https://lnkd.in/p/etM2pDjN"
     },
     {
-      "title": "Archicad: Revit Workflow",
+      "title": {
+        "en": "Archicad: Revit Workflow",
+        "es": "Archicad: flujo de trabajo con Revit"
+      },
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7088116347187998720/"
     },
     {
-      "title": "Revit: Parameters and formulas",
+      "title": {
+        "en": "Revit: Parameters and formulas",
+        "es": "Revit: parámetros y fórmulas"
+      },
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7297668306528878592/"
     },
     {
-      "title": "Revit: Introduction to Dynamo for Revit",
+      "title": {
+        "en": "Revit: Introduction to Dynamo for Revit",
+        "es": "Revit: introducción a Dynamo para Revit"
+      },
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7418774250435649536/"
     },
     {
-      "title": "Certification Prep: Revit for Electrical Design Professionals",
+      "title": {
+        "en": "Certification Prep: Revit for Electrical Design Professionals",
+        "es": "Preparación para la certificación: Revit para profesionales del diseño eléctrico"
+      },
       "url": "https://lnkd.in/p/eVtPwhQv"
     },
     {
-      "title": "Basic MEP Systems Calculation and Design",
+      "title": {
+        "en": "Basic MEP Systems Calculation and Design",
+        "es": "Cálculo y diseño básico de instalaciones MEP"
+      },
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7423818481177059328/"
     },
     {
-      "title": "Introduction to BIM Project Management",
+      "title": {
+        "en": "Introduction to BIM Project Management",
+        "es": "Introducción a la gestión de proyectos BIM"
+      },
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7481068586984448000/"
     }
   ],
   "collaborations": [
     {
       "partner": "QUARK (SENER Group)",
-      "project": "2 Data Centers",
-      "location": "Spain"
+      "project": {
+        "en": "2 Data Centers",
+        "es": "2 centros de datos"
+      },
+      "location": {
+        "en": "Spain",
+        "es": "España"
+      }
     },
     {
       "partner": "EIFFAGE",
-      "project": "ROVI Pharmaceutical Plant",
-      "location": "Spain"
+      "project": {
+        "en": "ROVI Pharmaceutical Plant",
+        "es": "Planta farmacéutica ROVI"
+      },
+      "location": {
+        "en": "Spain",
+        "es": "España"
+      }
     },
     {
       "partner": "MODELICAL",
-      "project": "3 Hospitals",
-      "location": "Honduras"
+      "project": {
+        "en": "3 Hospitals",
+        "es": "3 hospitales"
+      },
+      "location": {
+        "en": "Honduras",
+        "es": "Honduras"
+      }
     },
     {
       "partner": "EDIFESA",
-      "project": "Student Residence",
-      "location": "Spain"
+      "project": {
+        "en": "Student Residence",
+        "es": "Residencia de estudiantes"
+      },
+      "location": {
+        "en": "Spain",
+        "es": "España"
+      }
     },
     {
       "partner": "GYGSA",
-      "project": "Dam Infrastructure",
-      "location": "Latin America"
+      "project": {
+        "en": "Dam Infrastructure",
+        "es": "Infraestructura de presa"
+      },
+      "location": {
+        "en": "Latin America",
+        "es": "Latinoamérica"
+      }
     }
   ],
   "projects": [],
