@@ -11,14 +11,14 @@ adriso94yo.github.io/
 ├── docs/                   # Única carpeta servida públicamente por GitHub Pages
 │   ├── index.html          # Web pública moderna, bilingüe y responsive
 │   ├── css/
-│   │   └── styles.css      # Estilos web + Motor de impresión A4
+│   │   └── styles.css      # Estilos web
 │   ├── js/
-│   │   └── app.js          # Renderizado dinámico, selector ES/EN y descargas
+│   │   ├── app.js          # Renderizado dinámico y selector ES/EN
+│   │   └── cv-pdf.js       # Creación del CV en PDF al pulsar el botón
 │   ├── data/
 │   │   └── cv.json         # Fuente única de datos (bilingüe)
-│   ├── files/
-│   │   ├── cv-en.pdf       # Curriculum descargable en inglés
-│   │   └── cv-es.pdf       # Curriculum descargable en español
+│   ├── files/              # PDF antiguos, que la web ya no usa
+│   ├── fonts/, vendor/     # Fuentes y librería del PDF
 │   └── images/             # Fotografías y capturas de proyectos
 │
 ├── editor/                 # Aplicación local del propietario (NO publicada en la web)
@@ -48,7 +48,6 @@ La información de la web se edita en la página de Notion **CV y Portafolio · 
 - Los cambios hechos en `cv.json` a mano o con el editor local se pierden en la siguiente actualización. Haz los cambios en Notion.
 - No cambies los nombres de las columnas de Notion ni los valores de **Clave web**.
 - Cada texto tiene una columna por idioma. Si falta la traducción, la web muestra el texto en el otro idioma.
-- Los PDF no se generan desde Notion.
 - GitHub puede pausar las actualizaciones automáticas si el repositorio pasa 60 días sin actividad. Se reactivan en la pestaña **Actions**.
 
 ---
@@ -97,18 +96,14 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ---
 
-## 📄 Impresión y Exportación a Formato A4
+## 📄 Exportación a PDF
 
-La web pública (`docs/`) incluye una hoja de estilos de impresión de alta precisión (`@media print`):
-1. En la web pública, pulsa el botón **Imprimir A4** (o presiona `Ctrl + P`).
-2. En el cuadro de diálogo de impresión de tu navegador:
-   - **Destino:** *Guardar como PDF* (o tu impresora física).
-   - **Páginas:** *Todas*.
-   - **Diseño:** *Vertical*.
-   - **Tamaño de papel:** *A4*.
-   - **Márgenes:** *Predeterminados* o *Ninguno*.
-   - **Opciones:** Activa la casilla **«Gráficos de fondo»** y desactiva **«Encabezados y pies de página»**.
-3. El documento se generará con un diseño editorial limpio, sin botones ni menús web, adaptado a 2 páginas ejecutivas.
+El botón **Descargar PDF** crea el CV en el navegador en el momento de pulsarlo, en el idioma elegido y con los datos publicados en `cv.json`. El resultado tiene texto seleccionable, todos los enlaces activos y un enlace y un QR al CV digital.
+
+- El diseño está en `docs/js/cv-pdf.js`. Usa [pdfmake](https://pdfmake.org) 0.3.17 (`docs/vendor/`) y las fuentes de la web (`docs/fonts/`), que solo se cargan al pulsar el botón.
+- Las columnas **Logros (ES)** y **Logros (EN)** de la tabla Experiencia de Notion admiten un logro por línea. Salen en negrita en la web y en el PDF.
+- Un cambio en Notion llega al PDF cuando llega a la web: con la siguiente lectura o con **Run workflow**.
+- Si cambia la dirección de la web, hay que actualizar `WEB` en `docs/js/cv-pdf.js`.
 
 ---
 

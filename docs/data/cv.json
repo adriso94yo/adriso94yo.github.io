@@ -2,16 +2,16 @@
   "profile": {
     "name": "Adrian Sotolongo Rodríguez",
     "title": {
-      "en": "Architect & Senior BIM Coordinator",
-      "es": "Arquitecto y Coordinador BIM Sénior"
+      "en": "Architect | MEP BIM Coordination & BIM Tool Development",
+      "es": "Arquitecto | Coordinación BIM MEP y desarrollo de herramientas BIM"
     },
     "headline": {
-      "en": "Senior BIM Coordinator (MEP/ARC) | Revit & ACC | ISO 19650 | Dynamo & LISP Automation",
-      "es": "Coordinador BIM sénior (MEP/ARQ) | Revit y ACC | ISO 19650 | Automatización Dynamo y LISP"
+      "en": "ISO 19650 | Revit & ACC | BIM & CAD Automation with Dynamo and LISP",
+      "es": "ISO 19650 | Revit y ACC | Automatización BIM y CAD con Dynamo y LISP"
     },
     "summary": {
-      "en": "Architect and Senior BIM Coordinator specialized in interdisciplinary MEP/ARC modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in technical team coordination, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
-      "es": "Arquitecto y coordinador BIM especializado en modelado interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en dirección de equipos técnicos, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
+      "en": "Architect specialized in interdisciplinary MEP/ARC BIM coordination and modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in the technical coordination of building disciplines, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
+      "es": "Arquitecto especializado en coordinación y modelado BIM interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en coordinación técnica de especialidades, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
     },
     "email": "adriso94yo@gmail.com",
     "phone": "+34 613 087 100",
@@ -27,16 +27,16 @@
       "es": "Adrian Sotolongo Rodríguez"
     },
     "profile.title": {
-      "en": "Architect & Senior BIM Coordinator",
-      "es": "Arquitecto y Coordinador BIM Sénior"
+      "en": "Architect | MEP BIM Coordination & BIM Tool Development",
+      "es": "Arquitecto | Coordinación BIM MEP y desarrollo de herramientas BIM"
     },
     "profile.headline": {
-      "en": "Senior BIM Coordinator (MEP/ARC) | Revit & ACC | ISO 19650 | Dynamo & LISP Automation",
-      "es": "Coordinador BIM sénior (MEP/ARQ) | Revit y ACC | ISO 19650 | Automatización Dynamo y LISP"
+      "en": "ISO 19650 | Revit & ACC | BIM & CAD Automation with Dynamo and LISP",
+      "es": "ISO 19650 | Revit y ACC | Automatización BIM y CAD con Dynamo y LISP"
     },
     "profile.summary": {
-      "en": "Architect and Senior BIM Coordinator specialized in interdisciplinary MEP/ARC modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in technical team coordination, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
-      "es": "Arquitecto y coordinador BIM especializado en modelado interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en dirección de equipos técnicos, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
+      "en": "Architect specialized in interdisciplinary MEP/ARC BIM coordination and modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in the technical coordination of building disciplines, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
+      "es": "Arquitecto especializado en coordinación y modelado BIM interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en coordinación técnica de especialidades, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
     },
     "profile.location": {
       "en": "Madrid, Spain",
@@ -147,8 +147,8 @@
       "es": "PROYECTOS"
     },
     "nav.role": {
-      "en": "SENIOR BIM COORDINATOR & ARCHITECT",
-      "es": "COORDINADOR BIM & ARQUITECTO"
+      "en": "ARCHITECT · BIM COORDINATION & DEVELOPMENT",
+      "es": "ARQUITECTO · COORDINACIÓN Y DESARROLLO BIM"
     },
     "footer.copyright": {
       "en": "© {año} · Personal Portfolio & Web CV",
@@ -183,12 +183,12 @@
       "es": "Actualidad"
     },
     "page.title": {
-      "en": "Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect",
-      "es": "Adrian Sotolongo Rodríguez · Coordinador BIM Sénior y Arquitecto"
+      "en": "Adrian Sotolongo Rodríguez · Architect, BIM Coordination & Development",
+      "es": "Adrian Sotolongo Rodríguez · Arquitecto, coordinación y desarrollo BIM"
     },
     "page.description": {
-      "en": "Adrian Sotolongo Rodríguez — Architect and Senior BIM Coordinator (MEP/ARC). Specialist in Revit, Autodesk Construction Cloud (ACC), ISO 19650, and automation with Dynamo and LISP.",
-      "es": "Adrian Sotolongo Rodríguez — Arquitecto y Coordinador BIM Sénior (MEP/ARQ). Especialista en Revit, Autodesk Construction Cloud (ACC), ISO 19650 y automatización con Dynamo y LISP."
+      "en": "Adrian Sotolongo Rodríguez — Architect specialized in BIM coordination (MEP/ARC). Revit, Autodesk Construction Cloud (ACC), ISO 19650, and BIM and CAD automation with Dynamo and LISP.",
+      "es": "Adrian Sotolongo Rodríguez — Arquitecto especializado en coordinación BIM (MEP/ARQ). Revit, Autodesk Construction Cloud (ACC), ISO 19650 y automatización BIM y CAD con Dynamo y LISP."
     }
   },
   "marquee": [
@@ -408,9 +408,10 @@
     {
       "id": "exp-1",
       "company": "Morph",
+      "url": "https://www.morph.es/",
       "role": {
-        "en": "BIM Coordinator",
-        "es": "Coordinador BIM"
+        "en": "MEP BIM Modeling Lead",
+        "es": "Responsable de Modelado BIM MEP"
       },
       "place": {
         "en": "Madrid, Spain",
@@ -433,12 +434,17 @@
           "Desarrollo de automatizaciones con Dynamo y LISP para agilizar tareas repetitivas e integración de herramientas de IA (Gemini, NotebookLM) para mejorar la productividad del equipo."
         ]
       },
+      "achievements": {
+        "en": [],
+        "es": []
+      },
       "specialties": "HVAC, FP, PLB, SAN, ELEC, VENT, POOL",
       "tools": "Revit, Dynamo, AutoCAD, EasyDuct, ACC, Autodesk Forma, BimVision, Presto (Cost-it), Google Suite, Gemini, NotebookLM, Antigravity"
     },
     {
       "id": "exp-2",
       "company": "OnePlan",
+      "url": "https://www.oneplan.io/es/",
       "role": {
         "en": "CAD Architect",
         "es": "Arquitecto CAD"
@@ -460,12 +466,17 @@
           "Elaboración y edición de planos de infraestructuras deportivas, accesos y zonas logísticas como parte de la planificación de los Juegos Olímpicos de 2026."
         ]
       },
+      "achievements": {
+        "en": [],
+        "es": []
+      },
       "specialties": "",
       "tools": "AutoCAD, BricsCAD, Google Sheets, GIS"
     },
     {
       "id": "exp-3",
       "company": "CBS (CAD&BIM Services)",
+      "url": "https://cadbimservices.com/en/home-2/",
       "role": {
         "en": "BIM/CAD Specialist",
         "es": "Especialista BIM/CAD"
@@ -487,12 +498,21 @@
           "Modelado, coordinación y preparación de documentación BIM y CAD para distintas empresas, entre ellas Modelical, GYGSA, EDIFESA y SENER (Quark), en proyectos de centros de datos, hospitales, presas y edificios residenciales."
         ]
       },
+      "achievements": {
+        "en": [
+          "Contributed to 7 projects for 4 companies: 2 data centers, 3 hospitals, 1 dam, and 1 student residence."
+        ],
+        "es": [
+          "Participación en 7 proyectos para 4 empresas: 2 centros de datos, 3 hospitales, 1 presa y 1 residencia de estudiantes."
+        ]
+      },
       "specialties": "HVAC, FP, PLB, SAN, ELEC",
       "tools": "Revit, AutoCAD, Google Suite, ACC, Autodesk Viewer"
     },
     {
       "id": "exp-4",
       "company": "DIOC ingeniería",
+      "url": "https://diocingenieria.com/",
       "role": {
         "en": "BIM/CAD Modeler",
         "es": "Modelador BIM/CAD"
@@ -514,12 +534,17 @@
           "Participación en el diseño y coordinación BIM junto con EIFFAGE en un proyecto de planta farmacéutica. Elaboración de planos As-Built, mediciones de materiales y organización de esquemas y etiquetado técnico en documentación y obra."
         ]
       },
+      "achievements": {
+        "en": [],
+        "es": []
+      },
       "specialties": "HVAC, FP, PLB, SAN, ELEC",
       "tools": "Revit, AutoCAD, Google Suite, ACC, Autodesk Viewer"
     },
     {
       "id": "exp-5",
       "company": "OnePlan",
+      "url": "https://www.oneplan.io/es/",
       "role": {
         "en": "CAD Architect",
         "es": "Arquitecto CAD"
@@ -541,12 +566,17 @@
           "Elaboración de planos CAD para la planificación de eventos de los Juegos Olímpicos de París 2024, exportados a una plataforma SIG para su georreferenciación."
         ]
       },
+      "achievements": {
+        "en": [],
+        "es": []
+      },
       "specialties": "",
       "tools": "AutoCAD, BricsCAD, Google Sheets, GIS"
     },
     {
       "id": "exp-6",
       "company": "OSÉS Construcción",
+      "url": "https://ferminoses.com/",
       "role": {
         "en": "BIM/CAD Specialist & Site Manager Assistant",
         "es": "Especialista BIM/CAD y asistente de jefe de obra"
@@ -568,12 +598,17 @@
           "Apoyo en la implantación BIM mediante creación de modelos, mediciones de materiales y estudios de costes para demostrar sus ventajas."
         ]
       },
+      "achievements": {
+        "en": [],
+        "es": []
+      },
       "specialties": "ARCH",
       "tools": "Revit, AutoCAD, Google Suite, MS Office, ACC, Autodesk Viewer, Presto"
     },
     {
       "id": "exp-7",
       "company": "IPROYAZ",
+      "url": "https://cr.linkedin.com/company/iproyaz",
       "role": {
         "en": "BIM/CAD Specialist & Design Architect",
         "es": "Especialista BIM/CAD y arquitecto proyectista"
@@ -595,6 +630,10 @@
           "Modelado, diseño y elaboración de planos y documentación para proyectos arquitectónicos, incluidos edificios residenciales, oficinas e instalaciones industriales."
         ]
       },
+      "achievements": {
+        "en": [],
+        "es": []
+      },
       "specialties": "ARCH, PLB, SAN",
       "tools": "Revit, ArchiCAD, AutoCAD, Google Suite, MS Office, ACC, Autodesk Viewer, BIMx"
     }
@@ -610,6 +649,7 @@
         "en": "ETSAVA, University of Valladolid, Spain",
         "es": "ETSAVA, Universidad de Valladolid, España"
       },
+      "url": "https://www.uva.es/export/sites/uva/",
       "period": {
         "en": "September 2022 – June 2023",
         "es": "Septiembre 2022 – Junio 2023"
@@ -625,6 +665,7 @@
         "en": "Technological University of Havana (CUJAE), Cuba",
         "es": "Universidad Tecnológica de La Habana (CUJAE), Cuba"
       },
+      "url": "https://cujae.edu.cu/",
       "period": {
         "en": "June 2018",
         "es": "Junio 2018"

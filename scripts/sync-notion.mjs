@@ -90,6 +90,11 @@ const bilingual = (row, name) => ({ en: row[`${name} (EN)`], es: row[`${name} (E
 const withSpanish = (row, name) => ({ en: row[name], es: row[`${name} (ES)`] || row[name] });
 const withEnglish = (row, name) => ({ en: row[`${name} (EN)`] || row[name], es: row[name] });
 const paragraphs = text => text.split('\n').map(p => p.trim()).filter(Boolean);
+const bilingualList = (row, name) => {
+  const en = paragraphs(row[`${name} (EN)`] ?? '');
+  const es = paragraphs(row[`${name} (ES)`] ?? '');
+  return { en: en.length ? en : es, es: es.length ? es : en };
+};
 
 // Los enlaces de archivos de Notion caducan en una hora, así que las imágenes se copian al repositorio.
 async function saveImage(file, existing, used) {
@@ -197,6 +202,7 @@ async function main() {
     experience: rows.experience.map(row => ({
       id: row['ID web'] || row.id,
       company: row.Empresa,
+      url: row['Web de la empresa'],
       role: bilingual(row, 'Puesto'),
       place: withSpanish(row, 'Lugar'),
       period: bilingual(row, 'Periodo'),
@@ -205,6 +211,7 @@ async function main() {
         en: paragraphs(row['Descripción (EN)']),
         es: paragraphs(row['Descripción (ES)'])
       },
+      achievements: bilingualList(row, 'Logros'),
       specialties: row.Especialidades,
       tools: row.Herramientas
     })),
@@ -212,6 +219,7 @@ async function main() {
       id: row['ID web'] || row.id,
       title: bilingual(row, 'Título'),
       school: withSpanish(row, 'Centro'),
+      url: row['Web del centro'],
       period: bilingual(row, 'Periodo')
     })),
     certifications: rows.certifications.map(row => ({
