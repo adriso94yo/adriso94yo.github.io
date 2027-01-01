@@ -32,6 +32,11 @@
       'labels.specialties': 'Especialidades',
       'labels.tools': 'Herramientas',
       'labels.present': 'Actualidad',
+      'a11y.controls': 'Controles rápidos',
+      'a11y.language': 'Selector de idioma',
+      'a11y.theme': 'Selector de tema',
+      'a11y.dark': 'Modo oscuro',
+      'a11y.light': 'Modo claro',
       'page.title': 'Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect'
     },
     en: {
@@ -58,6 +63,17 @@
       'labels.specialties': 'Specialties',
       'labels.tools': 'Tools',
       'labels.present': 'Present',
+      'types.Residencial': 'Residential',
+      'types.Sanitario': 'Healthcare',
+      'types.Oficinas': 'Offices',
+      'types.Centro de datos': 'Data center',
+      'types.Infraestructura': 'Infrastructure',
+      'types.Otro': 'Other',
+      'a11y.controls': 'Quick controls',
+      'a11y.language': 'Language selector',
+      'a11y.theme': 'Theme selector',
+      'a11y.dark': 'Dark mode',
+      'a11y.light': 'Light mode',
       'page.title': 'Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect'
     }
   };
@@ -112,6 +128,12 @@
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const value = getText(el.getAttribute('data-i18n'));
       if (value) el.textContent = value;
+    });
+
+    document.querySelectorAll('[data-i18n-label]').forEach(el => {
+      const value = getText(el.getAttribute('data-i18n-label'));
+      el.setAttribute('aria-label', value);
+      if (el.title) el.title = value;
     });
 
     // Update Language Buttons
@@ -179,7 +201,7 @@
     container.innerHTML = locationPill + links.map(l => `
       <a href="${esc(l.url)}" class="contact-pill"${l.url.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>
         <img class="icon-svg" src="icons/${linkIcon(l.url)}.svg" alt="">
-        <span>${esc(l.label)}</span>
+        <span>${esc(getLoc(l.label, currentLang))}</span>
       </a>`).join('');
   }
 
@@ -202,7 +224,7 @@
     container.innerHTML = list.map(p => {
       const title = esc(getLoc(p.title, currentLang));
       const url = safeUrl(p.url);
-      const meta = [p.type, p.client, p.location, p.year].filter(Boolean).map(esc).join(' · ');
+      const meta = [getText(`types.${p.type}`) || p.type, p.client, getLoc(p.location, currentLang), p.year].filter(Boolean).map(esc).join(' · ');
       const details = [getLoc(p.role, currentLang), getLoc(p.description, currentLang)]
         .filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('');
       return `
@@ -228,7 +250,7 @@
     container.innerHTML = list.map(item => `
       <div class="edu-showcase-box spotlight-card">
         <h4 class="edu-showcase-title">${esc(getLoc(item.title, currentLang))}</h4>
-        <div class="edu-showcase-school">${esc(item.school)}</div>
+        <div class="edu-showcase-school">${esc(getLoc(item.school, currentLang))}</div>
         <div class="edu-showcase-date">[${esc(getLoc(item.period, currentLang))}]</div>
       </div>
     `).join('');
@@ -239,16 +261,15 @@
     const softContainer = document.getElementById('software-tags');
     if (softContainer && cvData.software) {
       softContainer.innerHTML = cvData.software.map(s => `
-        <span class="soft-pill-tag">${esc(s)}</span>
+        <span class="soft-pill-tag">${esc(getLoc(s, currentLang))}</span>
       `).join('');
     }
 
     // Skills
     const skillsContainer = document.getElementById('skills-tags');
     if (skillsContainer && cvData.skills) {
-      const skills = (currentLang === 'es' && cvData.skills_es) || cvData.skills;
-      skillsContainer.innerHTML = skills.map(sk => `
-        <span class="skill-pill-chip">${esc(sk)}</span>
+      skillsContainer.innerHTML = cvData.skills.map(sk => `
+        <span class="skill-pill-chip">${esc(getLoc(sk, currentLang))}</span>
       `).join('');
     }
   }
@@ -259,7 +280,7 @@
     const list = cvData.certifications || [];
 
     container.innerHTML = list.map(cert => {
-      const title = typeof cert === 'string' ? cert : (cert.title || cert.name || '');
+      const title = typeof cert === 'string' ? cert : getLoc(cert.title || cert.name, currentLang);
       const url = typeof cert === 'object' && cert ? cert.url : null;
 
       if (url) {
@@ -315,9 +336,9 @@
       <div class="collab-showcase-card spotlight-card">
         <div>
           <div class="collab-tag-partner">✦ ${esc(c.partner)}</div>
-          <div class="collab-title-project">${esc(c.project)}</div>
+          <div class="collab-title-project">${esc(getLoc(c.project, currentLang))}</div>
         </div>
-        <div class="collab-meta-loc"><img class="icon-svg icon-svg--sm" src="icons/location.svg" alt=""> ${esc(c.location || '')}</div>
+        <div class="collab-meta-loc"><img class="icon-svg icon-svg--sm" src="icons/location.svg" alt=""> ${esc(getLoc(c.location, currentLang))}</div>
       </div>
     `).join('');
   }
@@ -330,7 +351,7 @@
     container.innerHTML = list.map(job => {
       const role = esc(getLoc(job.role, currentLang));
       const company = esc(job.company || '');
-      const place = esc(job.place || '');
+      const place = esc(getLoc(job.place, currentLang));
       const period = esc(getLoc(job.period, currentLang));
       const isCurrent = Boolean(job.current);
 
