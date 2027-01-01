@@ -13,10 +13,12 @@ window.createCvPdf = async function (cv, lang) {
   const LINK_COLOR = '#7a4f0c';
   const WIDTH = 505; // A4 menos los márgenes laterales, en puntos
 
-  const fontUrl = weight => new URL(`fonts/inter-${weight}.ttf`, document.baseURI).href;
+  // Las mismas fuentes que la web: títulos, texto y datos técnicos
+  const fontUrl = file => new URL(`fonts/${file}.ttf`, document.baseURI).href;
   pdfMake.setFonts({
-    Inter: { normal: fontUrl(400), bold: fontUrl(600) },
-    InterBold: { normal: fontUrl(700), bold: fontUrl(700) }
+    Display: { normal: fontUrl('space-grotesk-600'), bold: fontUrl('space-grotesk-700') },
+    Body: { normal: fontUrl('inter-400'), bold: fontUrl('inter-600') },
+    Mono: { normal: fontUrl('jetbrains-mono-400'), bold: fontUrl('jetbrains-mono-700') }
   });
 
   const loc = value => (typeof value === 'string' ? value : value?.[lang] || value?.en || value?.es || '');
@@ -31,21 +33,21 @@ window.createCvPdf = async function (cv, lang) {
     .flatMap((p, i) => (i ? [' · ', p] : [p]));
   const bullets = (items, after = 2) => ({ ul: items, markerColor: '#222222', margin: [0, 2, 0, after] });
   const detail = (key, value) => (value
-    ? [{ text: [{ text: `${text(key)}: `, bold: true }, value], fontSize: 8.1, color: '#555555' }]
+    ? [{ text: [{ text: `${text(key)}: `, font: 'Mono', bold: true, fontSize: 7.2, color: '#333333' }, value], fontSize: 8, color: '#555555', margin: [0, 1, 0, 0] }]
     : []);
 
   const entry = (title, sub, period, body = []) => ({
     unbreakable: true,
-    margin: [0, 0, 0, 8],
+    margin: [0, 0, 0, 7],
     stack: [
       {
         columns: [
-          { width: '*', text: title, fontSize: 9.6, bold: true, color: '#111111' },
-          { width: 'auto', noWrap: true, text: String(period || ''), fontSize: 8.3, color: '#555555', margin: [0, 1, 0, 0] }
+          { width: '*', text: title, font: 'Display', bold: true, fontSize: 11, lineHeight: 1.05, color: '#111111' },
+          { width: 'auto', noWrap: true, text: String(period || ''), font: 'Mono', fontSize: 7.6, color: '#555555', margin: [0, 2, 0, 0] }
         ],
         columnGap: 16
       },
-      ...(sub.length ? [{ text: sub, color: '#444444' }] : []),
+      ...(sub.length ? [{ text: sub, bold: true, color: '#555555', margin: [0, 1, 0, 0] }] : []),
       ...body
     ]
   });
@@ -54,10 +56,10 @@ window.createCvPdf = async function (cv, lang) {
   const section = (key, items) => {
     if (!items.length) return [];
     const heading = [
-      { text: text(key).toUpperCase(), font: 'InterBold', fontSize: 9, characterSpacing: 0.5, color: '#111111' },
-      { canvas: [{ type: 'line', x1: 0, y1: 0, x2: WIDTH, y2: 0, lineWidth: 0.8, lineColor: '#222222' }], margin: [0, 2, 0, 5] }
+      { text: text(key).toUpperCase(), font: 'Display', bold: true, fontSize: 13, characterSpacing: 0.4, lineHeight: 1, color: LINK_COLOR },
+      { canvas: [{ type: 'line', x1: 0, y1: 0, x2: WIDTH, y2: 0, lineWidth: 1.5, lineColor: LINK_COLOR }], margin: [0, 2, 0, 5] }
     ];
-    return [{ unbreakable: true, margin: [0, 6, 0, 0], stack: [...heading, items[0]] }, ...items.slice(1)];
+    return [{ unbreakable: true, margin: [0, 7, 0, 0], stack: [...heading, items[0]] }, ...items.slice(1)];
   };
   const names = list => (list?.length ? [{ text: list.map(loc).join(' · '), margin: [0, 0, 0, 6] }] : []);
   const list = items => (items.length ? [bullets(items, 6)] : []);
@@ -94,11 +96,12 @@ window.createCvPdf = async function (cv, lang) {
     info: { title: `${name} · CV`, author: name },
     language: lang,
     pageSize: 'A4',
-    pageMargins: [45, 37, 45, 46],
-    defaultStyle: { font: 'Inter', fontSize: 8.8, lineHeight: 1.17, color: '#222222' },
+    pageMargins: [45, 34, 45, 38],
+    defaultStyle: { font: 'Body', fontSize: 8.8, lineHeight: 1.14, color: '#222222' },
     footer: (page, pages) => ({
-      margin: [45, 14, 45, 0],
-      fontSize: 7.5,
+      margin: [45, 12, 45, 0],
+      font: 'Mono',
+      fontSize: 6.8,
       color: '#666666',
       columns: [
         { text: `${name} · ${webLabel}` },
@@ -111,8 +114,8 @@ window.createCvPdf = async function (cv, lang) {
           {
             width: '*',
             stack: [
-              { text: name, font: 'InterBold', fontSize: 20, color: '#111111', lineHeight: 1 },
-              { text: text('profile.title'), fontSize: 11, bold: true, color: '#555555', margin: [0, 2, 0, 5] },
+              { text: name.toUpperCase(), font: 'Display', bold: true, fontSize: 21, color: '#111111', lineHeight: 1 },
+              { text: text('profile.title'), font: 'Display', fontSize: 12.5, color: '#555555', margin: [0, 2, 0, 6] },
               // El enlace a la propia web ya aparece destacado como CV digital
               {
                 text: join([
@@ -129,7 +132,7 @@ window.createCvPdf = async function (cv, lang) {
         ],
         columnGap: 24
       },
-      { text: text('profile.summary'), margin: [0, 9, 0, 6] },
+      { text: text('profile.summary'), fontSize: 9.4, margin: [0, 10, 0, 6] },
       ...section('sections.experience', experience),
       ...section('sections.projects', projects),
       ...section('sections.education', education),
