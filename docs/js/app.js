@@ -411,9 +411,9 @@
         paragraphsHtml = pList.map(p => `<p>${esc(p)}</p>`).join('');
       }
 
-      // Achievements with figures, shown first and in bold
+      // Achievements with figures, shown first
       const achievementsHtml = (job.achievements?.[currentLang] || [])
-        .map(a => `<p class="exp-achievement">${esc(a)}</p>`).join('');
+        .map(a => `<p>${esc(a)}</p>`).join('');
 
       // Specialties
       const specLine = job.specialties ? `

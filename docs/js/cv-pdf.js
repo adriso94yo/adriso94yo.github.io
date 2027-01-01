@@ -75,7 +75,7 @@ window.createCvPdf = async function (cv, lang) {
     loc(job.period),
     [
       bullets([
-        ...loc(job.achievements || []).map(a => ({ text: a, bold: true })),
+        ...loc(job.achievements || []),
         ...loc(job.paragraphs || [])
       ]),
       ...detail('labels.specialties', job.specialties),

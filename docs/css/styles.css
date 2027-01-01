@@ -1151,11 +1151,6 @@ a {
   line-height: 1.7;
 }
 
-.exp-bullet-list .exp-achievement {
-  color: var(--text-main);
-  font-weight: 600;
-}
-
 .exp-bullet-list p::before {
   content: '▸';
   position: absolute;
