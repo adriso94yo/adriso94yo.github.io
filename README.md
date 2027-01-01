@@ -1,6 +1,6 @@
 # CV Online Bilingüe & Editor Local · Adrian Sotolongo Rodríguez
 
-Sitio web profesional y portafolio bilingüe (Español / Inglés) para **GitHub Pages**, gestionado íntegramente desde un editor visual local sin necesidad de base de datos, backend ni servicios de terceros.
+Sitio web profesional y portafolio bilingüe (Español / Inglés) para **GitHub Pages**, con los datos gestionados desde Notion.
 
 ---
 
@@ -31,6 +31,24 @@ adriso94yo.github.io/
 ├── serve.mjs               # Servidor local ligero (Node.js sin dependencias)
 └── README.md               # Esta guía
 ```
+
+---
+
+## 🔄 Datos desde Notion
+
+La información de la web se edita en la página de Notion **CV y Portafolio · Adrian Sotolongo Rodríguez**. Cada 8 horas (00:00, 08:00 y 16:00, hora de Madrid), el flujo `.github/workflows/sync-notion.yml` lee esa página, actualiza `docs/data/cv.json` y publica la web si algo ha cambiado. Solo se publican las filas con la casilla **Mostrar en web** marcada.
+
+**Activarlo (una sola vez):**
+1. Crea una conexión interna en <https://app.notion.com/developers/connections>, con permiso de solo lectura de contenido.
+2. En la página de Notion, abre **••• → Connections → Add connection** y elige esa conexión.
+3. Copia el token de la conexión en GitHub, en **Settings → Secrets and variables → Actions → New repository secret**, con el nombre `NOTION_TOKEN`.
+
+**Actualizar al momento:** en la pestaña **Actions**, abre *Actualizar la web desde Notion* y pulsa **Run workflow**.
+
+- Los cambios hechos en `cv.json` a mano o con el editor local se pierden en la siguiente actualización. Haz los cambios en Notion.
+- No cambies los nombres de las columnas de Notion ni los valores de **Clave web**.
+- Los PDF no se generan desde Notion.
+- GitHub puede pausar las actualizaciones automáticas si el repositorio pasa 60 días sin actividad. Se reactivan en la pestaña **Actions**.
 
 ---
 

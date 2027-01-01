@@ -26,6 +26,7 @@
       'sections.education': 'FORMACIÓN ACADÉMICA',
       'sections.skills': 'SOFTWARE & ECOSISTEMA BIM',
       'sections.certifications': 'CERTIFICACIONES OFICIALES',
+      'sections.projects': 'PROYECTOS',
       'skills.competencies': 'COMPETENCIAS CLAVE',
       'skills.languages': 'IDIOMAS',
       'labels.specialties': 'Especialidades',
@@ -51,6 +52,7 @@
       'sections.education': 'ACADEMIC BACKGROUND',
       'sections.skills': 'BIM SOFTWARE & ECOSYSTEM',
       'sections.certifications': 'OFFICIAL CERTIFICATIONS',
+      'sections.projects': 'PROJECTS',
       'skills.competencies': 'CORE COMPETENCIES',
       'skills.languages': 'LANGUAGES',
       'labels.specialties': 'Specialties',
@@ -83,6 +85,12 @@
     return obj[lang] || obj['en'] || obj['es'] || '';
   }
 
+  // UI text: Notion value first, built-in dictionary as fallback
+  function getText(key) {
+    const value = getLoc(cvData?.texts?.[key], currentLang) || UI_TEXT[currentLang][key] || '';
+    return value.replace('{año}', new Date().getFullYear());
+  }
+
   // Detect language
   function detectLanguage() {
     const saved = localStorage.getItem('asr_cv_lang');
@@ -96,14 +104,14 @@
     if (!cvData) return;
 
     document.documentElement.lang = currentLang;
-    document.title = UI_TEXT[currentLang]['page.title'];
+    document.title = getText('page.title');
+    const description = getText('page.description');
+    if (description) document.querySelector('meta[name="description"]')?.setAttribute('content', description);
 
     // Update static labels with [data-i18n]
     document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.getAttribute('data-i18n');
-      if (UI_TEXT[currentLang] && UI_TEXT[currentLang][key]) {
-        el.textContent = UI_TEXT[currentLang][key];
-      }
+      const value = getText(el.getAttribute('data-i18n'));
+      if (value) el.textContent = value;
     });
 
     // Update Language Buttons
@@ -124,29 +132,8 @@
     document.getElementById('profile-headline').textContent = getLoc(prof.headline, currentLang);
     document.getElementById('profile-summary').textContent = getLoc(prof.summary, currentLang);
 
-    // Contact details
-    const mailEl = document.getElementById('contact-mail');
-    if (mailEl && prof.email) {
-      mailEl.href = `mailto:${prof.email}`;
-      document.getElementById('val-mail').textContent = prof.email;
-    }
-    const phoneEl = document.getElementById('contact-phone');
-    if (phoneEl && prof.phone) {
-      phoneEl.href = `tel:${prof.phone.replace(/\s+/g, '')}`;
-      document.getElementById('val-phone').textContent = prof.phone;
-    }
-    const locEl = document.getElementById('val-location');
-    if (locEl && prof.location) {
-      locEl.textContent = prof.location;
-    }
-    const linkedinEl = document.getElementById('contact-linkedin');
-    if (linkedinEl && prof.linkedin) {
-      linkedinEl.href = prof.linkedin;
-    }
-    const githubEl = document.getElementById('contact-github');
-    if (githubEl && prof.github) {
-      githubEl.href = prof.github;
-    }
+    renderContactLinks();
+    renderMarquee();
 
     // Render Sub-components
     renderEducation();
@@ -155,9 +142,82 @@
     renderLanguages();
     renderCollaborations();
     renderExperience();
+    renderProjects();
 
     // Re-bind interactive observers
     observeRevealElements();
+  }
+
+  // Only http(s), mailto and tel links are rendered
+  function safeUrl(url) {
+    return /^(https?:|mailto:|tel:)/i.test(url || '') ? url : '';
+  }
+
+  function linkIcon(url) {
+    if (url.startsWith('tel:')) return 'phone';
+    if (url.startsWith('mailto:')) return 'email';
+    if (url.includes('linkedin.com/')) return 'linkedin';
+    if (url.includes('//github.com/')) return 'github';
+    return 'web';
+  }
+
+  function renderContactLinks() {
+    const container = document.getElementById('contact-links');
+    const links = (cvData.links || []).filter(l => safeUrl(l.url));
+    if (!container || !links.length) return;
+
+    const email = links.find(l => l.url.startsWith('mailto:'));
+    if (email) document.getElementById('btn-contact')?.setAttribute('href', email.url);
+
+    const location = getText('profile.location') || cvData.profile?.location;
+    const locationPill = location ? `
+      <div class="contact-pill static-pill">
+        <img class="icon-svg" src="icons/location.svg" alt="">
+        <span>${esc(location)}</span>
+      </div>` : '';
+
+    container.innerHTML = locationPill + links.map(l => `
+      <a href="${esc(l.url)}" class="contact-pill"${l.url.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>
+        <img class="icon-svg" src="icons/${linkIcon(l.url)}.svg" alt="">
+        <span>${esc(l.label)}</span>
+      </a>`).join('');
+  }
+
+  function renderMarquee() {
+    const track = document.getElementById('marquee-track');
+    if (!track || !cvData.marquee?.length) return;
+    const items = cvData.marquee.map(item => `
+      <span class="marquee-item">${esc(getLoc(item, currentLang))}</span>
+      <span class="marquee-dot">✦</span>`).join('');
+    track.innerHTML = items + items; // Duplicated for smooth infinite loop
+  }
+
+  function renderProjects() {
+    const section = document.getElementById('portafolio');
+    const container = document.getElementById('projects-list');
+    if (!section || !container) return;
+    const list = cvData.projects || [];
+    section.hidden = !list.length;
+
+    container.innerHTML = list.map(p => {
+      const title = esc(getLoc(p.title, currentLang));
+      const url = safeUrl(p.url);
+      const meta = [p.type, p.client, p.location, p.year].filter(Boolean).map(esc).join(' · ');
+      const details = [getLoc(p.role, currentLang), getLoc(p.description, currentLang)]
+        .filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('');
+      return `
+        <article class="project-showcase-card spotlight-card">
+          ${(p.images || []).map(src => `<img class="project-image" src="${esc(src)}" alt="${title}" loading="lazy">`).join('')}
+          <h4 class="exp-heading-role">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${title} ↗</a>` : title}</h4>
+          ${meta ? `<div class="collab-meta-loc">${meta}</div>` : ''}
+          <div class="exp-bullet-list">${details}</div>
+          ${p.tools ? `
+            <div class="tech-spec-row">
+              <span class="tech-spec-label">${esc(getText('labels.tools'))}:</span>
+              <span class="tech-spec-value">${esc(p.tools)}</span>
+            </div>` : ''}
+        </article>`;
+    }).join('');
   }
 
   function renderEducation() {
@@ -186,7 +246,8 @@
     // Skills
     const skillsContainer = document.getElementById('skills-tags');
     if (skillsContainer && cvData.skills) {
-      skillsContainer.innerHTML = cvData.skills.map(sk => `
+      const skills = (currentLang === 'es' && cvData.skills_es) || cvData.skills;
+      skillsContainer.innerHTML = skills.map(sk => `
         <span class="skill-pill-chip">${esc(sk)}</span>
       `).join('');
     }
@@ -265,7 +326,6 @@
     const container = document.getElementById('experience-list');
     if (!container) return;
     const list = cvData.experience || [];
-    const t = UI_TEXT[currentLang];
 
     container.innerHTML = list.map(job => {
       const role = esc(getLoc(job.role, currentLang));
@@ -284,14 +344,14 @@
       // Specialties
       const specLine = job.specialties ? `
         <div class="tech-spec-row">
-          <span class="tech-spec-label">${t['labels.specialties']}:</span>
+          <span class="tech-spec-label">${esc(getText('labels.specialties'))}:</span>
           <span class="tech-spec-value">${esc(job.specialties)}</span>
         </div>` : '';
 
       // Tools
       const toolsLine = job.tools ? `
         <div class="tech-spec-row">
-          <span class="tech-spec-label">${t['labels.tools']}:</span>
+          <span class="tech-spec-label">${esc(getText('labels.tools'))}:</span>
           <span class="tech-spec-value">${esc(job.tools)}</span>
         </div>` : '';
 
@@ -306,7 +366,7 @@
               </div>
             </div>
             <div class="exp-pills-cluster">
-              ${isCurrent ? `<span class="badge-present-glow">${t['labels.present']}</span>` : ''}
+              ${isCurrent ? `<span class="badge-present-glow">${esc(getText('labels.present'))}</span>` : ''}
               <span class="badge-period-dark">[${period}]</span>
             </div>
           </div>
@@ -424,10 +484,6 @@
     currentLang = detectLanguage();
     currentTheme = detectTheme();
     applyTheme(currentTheme);
-
-    // Set current year
-    const yearEl = document.getElementById('current-year');
-    if (yearEl) yearEl.textContent = new Date().getFullYear();
 
     // Event listeners: Language
     document.getElementById('btn-lang-es')?.addEventListener('click', () => switchLang('es'));

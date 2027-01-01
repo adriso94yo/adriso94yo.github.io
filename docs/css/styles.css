@@ -1018,6 +1018,35 @@ a {
   color: var(--text-muted);
 }
 
+/* Proyectos del portafolio */
+#portafolio[hidden] {
+  display: none;
+}
+
+.projects-grid-showcase {
+  display: grid;
+  gap: 20px;
+}
+
+.project-showcase-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.project-showcase-card a {
+  color: inherit;
+}
+
+.project-image {
+  width: 100%;
+  border-radius: var(--radius-lg);
+}
+
 /* ==========================================================================
    Main Column: Experiencia Profesional (Timeline de Alto Impacto)
    ========================================================================== */
@@ -1412,6 +1441,10 @@ a {
   #proyectos {
     order: 6;
     margin-bottom: 0;
+  }
+  #portafolio {
+    order: 7;
+    margin: 72px 0 0;
   }
   .metrics-bento-grid {
     grid-template-columns: 1fr;

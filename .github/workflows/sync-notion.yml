@@ -1,0 +1,59 @@
+name: Actualizar la web desde Notion
+
+on:
+  schedule:
+    - cron: '0 0,8,16 * * *'
+      timezone: 'Europe/Madrid'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-notion
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Comprobar el acceso a Notion
+        id: access
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          if [ -n "$NOTION_TOKEN" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Falta el secreto NOTION_TOKEN. La web no se actualiza."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.access.outputs.ready
+        with:
+          ref: main
+
+      - name: Leer Notion
+        if: steps.access.outputs.ready
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: node scripts/sync-notion.mjs
+
+      - name: Publicar los cambios
+        if: steps.access.outputs.ready
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add docs/data/cv.json docs/images
+          if git diff --cached --quiet; then
+            echo "No hay cambios en Notion."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualizar datos desde Notion"
+          git push origin HEAD:main
+          # Un push hecho con el token de Actions puede no publicar Pages por sí solo.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" \
+            || echo "::warning::Los datos están guardados, pero no se pudo pedir la publicación."
