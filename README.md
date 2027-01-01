@@ -11,7 +11,7 @@ adriso94yo.github.io/
 ├── docs/                   # Única carpeta servida públicamente por GitHub Pages
 │   ├── index.html          # Web pública moderna, bilingüe y responsive
 │   ├── css/
-│   │   └── styles.css      # Estilos web + Motor de impresión A4
+│   │   └── styles.css      # Estilos web
 │   ├── js/
 │   │   └── app.js          # Renderizado dinámico, selector ES/EN y descargas
 │   ├── data/
@@ -48,7 +48,7 @@ La información de la web se edita en la página de Notion **CV y Portafolio · 
 - Los cambios hechos en `cv.json` a mano o con el editor local se pierden en la siguiente actualización. Haz los cambios en Notion.
 - No cambies los nombres de las columnas de Notion ni los valores de **Clave web**.
 - Cada texto tiene una columna por idioma. Si falta la traducción, la web muestra el texto en el otro idioma.
-- Los PDF no se generan desde Notion.
+- Si los datos cambian, también se regeneran los dos PDF del CV.
 - GitHub puede pausar las actualizaciones automáticas si el repositorio pasa 60 días sin actividad. Se reactivan en la pestaña **Actions**.
 
 ---
@@ -97,18 +97,14 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ---
 
-## 📄 Impresión y Exportación a Formato A4
+## 📄 Exportación a PDF
 
-La web pública (`docs/`) incluye una hoja de estilos de impresión de alta precisión (`@media print`):
-1. En la web pública, pulsa el botón **Imprimir A4** (o presiona `Ctrl + P`).
-2. En el cuadro de diálogo de impresión de tu navegador:
-   - **Destino:** *Guardar como PDF* (o tu impresora física).
-   - **Páginas:** *Todas*.
-   - **Diseño:** *Vertical*.
-   - **Tamaño de papel:** *A4*.
-   - **Márgenes:** *Predeterminados* o *Ninguno*.
-   - **Opciones:** Activa la casilla **«Gráficos de fondo»** y desactiva **«Encabezados y pies de página»**.
-3. El documento se generará con un diseño editorial limpio, sin botones ni menús web, adaptado a 2 páginas ejecutivas.
+El botón **Descargar PDF** de la web descarga el CV en el idioma elegido: `docs/files/cv-es.pdf` o `docs/files/cv-en.pdf`. `scripts/build-pdf.mjs` genera los dos desde `cv.json`, con texto seleccionable, todos los enlaces activos y un enlace y un QR al CV digital.
+
+- Se regeneran solos cuando la lectura de Notion trae algún cambio. Con **Run workflow** se generan siempre.
+- No edites los PDF a mano: la siguiente generación los sustituye. El diseño está en `scripts/build-pdf.mjs`.
+- Para generarlos en local hace falta Chrome: `node scripts/build-pdf.mjs`. Si no se llama `google-chrome`, indica su ruta en `CHROME_PATH`.
+- Si cambia la dirección de la web, hay que actualizar `WEB` en ese archivo y los dos QR de `scripts/pdf/`.
 
 ---
 

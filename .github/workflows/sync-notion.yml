@@ -40,12 +40,22 @@ jobs:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
         run: node scripts/sync-notion.mjs
 
+      # Al lanzarlo a mano, los PDF se generan siempre, por ejemplo tras cambiar su diseño.
+      - name: Generar los PDF
+        if: steps.access.outputs.ready
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || ! git diff --quiet -- docs/data/cv.json; then
+            node scripts/build-pdf.mjs
+          else
+            echo "No hay cambios en los datos. Los PDF siguen igual."
+          fi
+
       - name: Publicar los cambios
         if: steps.access.outputs.ready
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add docs/data/cv.json docs/images
+          git add docs/data/cv.json docs/images docs/files
           if git diff --cached --quiet; then
             echo "No hay cambios en Notion."
             exit 0

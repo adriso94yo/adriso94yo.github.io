@@ -408,6 +408,7 @@
     {
       "id": "exp-1",
       "company": "Morph",
+      "url": "https://www.morph.es/",
       "role": {
         "en": "BIM Coordinator",
         "es": "Coordinador BIM"
@@ -439,6 +440,7 @@
     {
       "id": "exp-2",
       "company": "OnePlan",
+      "url": "https://www.oneplan.io/es/",
       "role": {
         "en": "CAD Architect",
         "es": "Arquitecto CAD"
@@ -466,6 +468,7 @@
     {
       "id": "exp-3",
       "company": "CBS (CAD&BIM Services)",
+      "url": "https://cadbimservices.com/en/home-2/",
       "role": {
         "en": "BIM/CAD Specialist",
         "es": "Especialista BIM/CAD"
@@ -493,6 +496,7 @@
     {
       "id": "exp-4",
       "company": "DIOC ingeniería",
+      "url": "https://diocingenieria.com/",
       "role": {
         "en": "BIM/CAD Modeler",
         "es": "Modelador BIM/CAD"
@@ -520,6 +524,7 @@
     {
       "id": "exp-5",
       "company": "OnePlan",
+      "url": "https://www.oneplan.io/es/",
       "role": {
         "en": "CAD Architect",
         "es": "Arquitecto CAD"
@@ -547,6 +552,7 @@
     {
       "id": "exp-6",
       "company": "OSÉS Construcción",
+      "url": "https://ferminoses.com/",
       "role": {
         "en": "BIM/CAD Specialist & Site Manager Assistant",
         "es": "Especialista BIM/CAD y asistente de jefe de obra"
@@ -574,6 +580,7 @@
     {
       "id": "exp-7",
       "company": "IPROYAZ",
+      "url": "https://cr.linkedin.com/company/iproyaz",
       "role": {
         "en": "BIM/CAD Specialist & Design Architect",
         "es": "Especialista BIM/CAD y arquitecto proyectista"
@@ -610,6 +617,7 @@
         "en": "ETSAVA, University of Valladolid, Spain",
         "es": "ETSAVA, Universidad de Valladolid, España"
       },
+      "url": "https://www.uva.es/export/sites/uva/",
       "period": {
         "en": "September 2022 – June 2023",
         "es": "Septiembre 2022 – Junio 2023"
@@ -625,6 +633,7 @@
         "en": "Technological University of Havana (CUJAE), Cuba",
         "es": "Universidad Tecnológica de La Habana (CUJAE), Cuba"
       },
+      "url": "https://cujae.edu.cu/",
       "period": {
         "en": "June 2018",
         "es": "Junio 2018"

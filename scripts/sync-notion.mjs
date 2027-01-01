@@ -197,6 +197,7 @@ async function main() {
     experience: rows.experience.map(row => ({
       id: row['ID web'] || row.id,
       company: row.Empresa,
+      url: row['Web de la empresa'],
       role: bilingual(row, 'Puesto'),
       place: withSpanish(row, 'Lugar'),
       period: bilingual(row, 'Periodo'),
@@ -212,6 +213,7 @@ async function main() {
       id: row['ID web'] || row.id,
       title: bilingual(row, 'Título'),
       school: withSpanish(row, 'Centro'),
+      url: row['Web del centro'],
       period: bilingual(row, 'Periodo')
     })),
     certifications: rows.certifications.map(row => ({

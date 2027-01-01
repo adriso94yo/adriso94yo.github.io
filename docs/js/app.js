@@ -107,8 +107,17 @@
     return value.replace('{año}', new Date().getFullYear());
   }
 
-  // Detect language
+  // Detect language. ?lang=es|en (used by the links in the PDF) wins over the saved choice
   function detectLanguage() {
+    const url = new URL(window.location.href);
+    const requested = url.searchParams.get('lang');
+    if (requested === 'es' || requested === 'en') {
+      localStorage.setItem('asr_cv_lang', requested);
+      // Drop the parameter so that a later manual choice survives a reload
+      url.searchParams.delete('lang');
+      history.replaceState(null, '', url);
+      return requested;
+    }
     const saved = localStorage.getItem('asr_cv_lang');
     if (saved === 'es' || saved === 'en') return saved;
     const nav = (navigator.language || '').toLowerCase();
@@ -145,6 +154,9 @@
     if (pdfBtn && cvData.files) {
       const targetPdf = (currentLang === 'es' ? cvData.files.cv_es : cvData.files.cv_en) || cvData.files.cv_en;
       pdfBtn.setAttribute('href', targetPdf);
+      // Plain ASCII file name, which every browser and job portal accepts
+      const name = (cvData.profile?.name || '').normalize('NFD').replace(/[^\x20-\x7e]/g, '').trim().replace(/\s+/g, '-');
+      pdfBtn.setAttribute('download', `CV-${name}-${currentLang.toUpperCase()}.pdf`);
     }
 
     // Render Profile Header
