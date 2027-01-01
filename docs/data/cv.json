@@ -42,9 +42,121 @@
       "en": "Madrid, Spain",
       "es": "Madrid, España"
     },
+    "hero.available": {
+      "en": "ACTIVE · MADRID / AVAILABLE FOR COMPLEX PROJECTS",
+      "es": "ACTIVO · MADRID / DISPONIBLE PARA PROYECTOS SINGULARES"
+    },
+    "hero.spec": {
+      "en": "(MEP / ARC)",
+      "es": "(MEP / ARC)"
+    },
+    "hero.profileTag": {
+      "en": "00 / PROFESSIONAL STATEMENT",
+      "es": "00 / DECLARACIÓN PROFESIONAL"
+    },
+    "metrics.experience.value": {
+      "en": "07",
+      "es": "07"
+    },
+    "metrics.experience": {
+      "en": "YEARS OF TECHNICAL TRACK RECORD",
+      "es": "AÑOS DE TRAYECTORIA TÉCNICA"
+    },
+    "metrics.experience.desc": {
+      "en": "",
+      "es": "Modelado, coordinación interdisciplinar y gestión BIM en estudios y constructoras."
+    },
+    "metrics.iso": {
+      "en": "19650 WORKFLOWS",
+      "es": "19650 WORKFLOWS"
+    },
+    "metrics.iso.desc": {
+      "en": "",
+      "es": "Estandarización de procesos, BEP, auditoría y gestión documental en CDE (ACC)."
+    },
+    "metrics.coordination": {
+      "en": "CLASH DETECTION & COORDINATION",
+      "es": "COORDINACIÓN CLASH DETECTION"
+    },
+    "metrics.coordination.desc": {
+      "en": "",
+      "es": "Resolución de interferencias en infraestructuras críticas, centros de datos y hospitales."
+    },
+    "metrics.auto": {
+      "en": "DYNAMO · LISP · AI TOOLS",
+      "es": "DYNAMO · LISP · AI TOOLS"
+    },
+    "metrics.auto.desc": {
+      "en": "",
+      "es": "Automatización de tareas repetitivas e integración de herramientas de inteligencia artificial."
+    },
+    "sections.education": {
+      "en": "ACADEMIC BACKGROUND",
+      "es": "FORMACIÓN ACADÉMICA"
+    },
+    "sections.education.sub": {
+      "en": "",
+      "es": "TITULACIONES UNIVERSITARIAS"
+    },
+    "sections.experience": {
+      "en": "PROFESSIONAL EXPERIENCE",
+      "es": "EXPERIENCIA PROFESIONAL"
+    },
+    "sections.experience.sub": {
+      "en": "",
+      "es": "TRAYECTORIA EN COORDINACIÓN BIM, MODELADO MEP Y DIRECCIÓN"
+    },
+    "sections.skills": {
+      "en": "BIM SOFTWARE & ECOSYSTEM",
+      "es": "SOFTWARE & ECOSISTEMA BIM"
+    },
+    "sections.skills.sub": {
+      "en": "",
+      "es": "TECNOLOGÍAS DE MODELADO & AUTOMATIZACIÓN"
+    },
+    "skills.competencies": {
+      "en": "CORE COMPETENCIES",
+      "es": "COMPETENCIAS CLAVE"
+    },
+    "sections.certifications": {
+      "en": "OFFICIAL CERTIFICATIONS",
+      "es": "CERTIFICACIONES OFICIALES"
+    },
+    "sections.certifications.sub": {
+      "en": "",
+      "es": "ACREDITACIONES Y CURSOS ESPECIALIZADOS"
+    },
+    "skills.languages": {
+      "en": "LANGUAGES",
+      "es": "IDIOMAS"
+    },
+    "sections.languages.sub": {
+      "en": "",
+      "es": "COMPETENCIA LINGÜÍSTICA"
+    },
+    "sections.collabs": {
+      "en": "INFRASTRUCTURE & MAJOR COLLABORATIONS",
+      "es": "INFRAESTRUCTURAS & COLABORACIONES"
+    },
+    "sections.collabs.sub": {
+      "en": "",
+      "es": "PROYECTOS SINGULARES DE GRAN ESCALA"
+    },
+    "sections.projects": {
+      "en": "PROJECTS",
+      "es": "PROYECTOS"
+    },
     "nav.role": {
       "en": "SENIOR BIM COORDINATOR & ARCHITECT",
       "es": "COORDINADOR BIM & ARQUITECTO"
+    },
+    "footer.copyright": {
+      "en": "© {año} · Personal Portfolio & Web CV",
+      "es": "© {año} · Personal Portfolio & Web CV"
+    },
+    "footer.hosting": {
+      "en": "Hosted on GitHub Pages · Source data in cv.json",
+      "es": "Hosted on GitHub Pages · Source data in cv.json"
     },
     "actions.downloadPdf": {
       "en": "Download PDF",
@@ -57,50 +169,6 @@
     "actions.backToTop": {
       "en": "Back to top",
       "es": "Volver arriba"
-    },
-    "hero.available": {
-      "en": "ACTIVE · MADRID / AVAILABLE FOR COMPLEX PROJECTS",
-      "es": "ACTIVO · MADRID / DISPONIBLE PARA PROYECTOS SINGULARES"
-    },
-    "hero.profileTag": {
-      "en": "00 / PROFESSIONAL STATEMENT",
-      "es": "00 / DECLARACIÓN PROFESIONAL"
-    },
-    "metrics.experience": {
-      "en": "YEARS OF TECHNICAL TRACK RECORD",
-      "es": "AÑOS DE TRAYECTORIA TÉCNICA"
-    },
-    "metrics.coordination": {
-      "en": "CLASH DETECTION & COORDINATION",
-      "es": "COORDINACIÓN CLASH DETECTION"
-    },
-    "sections.experience": {
-      "en": "PROFESSIONAL EXPERIENCE",
-      "es": "EXPERIENCIA PROFESIONAL"
-    },
-    "sections.collabs": {
-      "en": "INFRASTRUCTURE & MAJOR COLLABORATIONS",
-      "es": "INFRAESTRUCTURAS & COLABORACIONES"
-    },
-    "sections.education": {
-      "en": "ACADEMIC BACKGROUND",
-      "es": "FORMACIÓN ACADÉMICA"
-    },
-    "sections.skills": {
-      "en": "BIM SOFTWARE & ECOSYSTEM",
-      "es": "SOFTWARE & ECOSISTEMA BIM"
-    },
-    "sections.certifications": {
-      "en": "OFFICIAL CERTIFICATIONS",
-      "es": "CERTIFICACIONES OFICIALES"
-    },
-    "skills.competencies": {
-      "en": "CORE COMPETENCIES",
-      "es": "COMPETENCIAS CLAVE"
-    },
-    "skills.languages": {
-      "en": "LANGUAGES",
-      "es": "IDIOMAS"
     },
     "labels.specialties": {
       "en": "Specialties",
@@ -117,74 +185,6 @@
     "page.title": {
       "en": "Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect",
       "es": "Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect"
-    },
-    "hero.spec": {
-      "en": "(MEP / ARC)",
-      "es": "(MEP / ARC)"
-    },
-    "metrics.experience.value": {
-      "en": "07",
-      "es": "07"
-    },
-    "metrics.experience.desc": {
-      "en": "",
-      "es": "Modelado, coordinación interdisciplinar y gestión BIM en estudios y constructoras."
-    },
-    "metrics.iso": {
-      "en": "19650 WORKFLOWS",
-      "es": "19650 WORKFLOWS"
-    },
-    "metrics.iso.desc": {
-      "en": "",
-      "es": "Estandarización de procesos, BEP, auditoría y gestión documental en CDE (ACC)."
-    },
-    "metrics.coordination.desc": {
-      "en": "",
-      "es": "Resolución de interferencias en infraestructuras críticas, centros de datos y hospitales."
-    },
-    "metrics.auto": {
-      "en": "DYNAMO · LISP · AI TOOLS",
-      "es": "DYNAMO · LISP · AI TOOLS"
-    },
-    "metrics.auto.desc": {
-      "en": "",
-      "es": "Automatización de tareas repetitivas e integración de herramientas de inteligencia artificial."
-    },
-    "sections.education.sub": {
-      "en": "",
-      "es": "TITULACIONES UNIVERSITARIAS"
-    },
-    "sections.skills.sub": {
-      "en": "",
-      "es": "TECNOLOGÍAS DE MODELADO & AUTOMATIZACIÓN"
-    },
-    "sections.certifications.sub": {
-      "en": "",
-      "es": "ACREDITACIONES Y CURSOS ESPECIALIZADOS"
-    },
-    "sections.languages.sub": {
-      "en": "",
-      "es": "COMPETENCIA LINGÜÍSTICA"
-    },
-    "sections.collabs.sub": {
-      "en": "",
-      "es": "PROYECTOS SINGULARES DE GRAN ESCALA"
-    },
-    "sections.experience.sub": {
-      "en": "",
-      "es": "TRAYECTORIA EN COORDINACIÓN BIM, MODELADO MEP Y DIRECCIÓN"
-    },
-    "sections.projects": {
-      "en": "PROJECTS",
-      "es": "PROYECTOS"
-    },
-    "footer.copyright": {
-      "en": "© {año} · Personal Portfolio & Web CV",
-      "es": "© {año} · Personal Portfolio & Web CV"
-    },
-    "footer.hosting": {
-      "en": "Hosted on GitHub Pages · Source data in cv.json",
-      "es": "Hosted on GitHub Pages · Source data in cv.json"
     },
     "page.description": {
       "en": "",
