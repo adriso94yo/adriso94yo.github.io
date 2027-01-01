@@ -1,4 +1,4 @@
-﻿{
+{
   "profile": {
     "name": "Adrian Sotolongo Rodríguez",
     "title": {
@@ -21,11 +21,245 @@
     "github": "https://github.com/adriso94yo",
     "portfolio": ""
   },
+  "texts": {
+    "profile.name": {
+      "en": "Adrian Sotolongo Rodríguez",
+      "es": "Adrian Sotolongo Rodríguez"
+    },
+    "profile.title": {
+      "en": "Architect & Senior BIM Coordinator",
+      "es": "Arquitecto y Coordinador BIM Sénior"
+    },
+    "profile.headline": {
+      "en": "Senior BIM Coordinator (MEP/ARC) | Revit & ACC | ISO 19650 | Dynamo & LISP Automation",
+      "es": "Coordinador BIM sénior (MEP/ARQ) | Revit y ACC | ISO 19650 | Automatización Dynamo y LISP"
+    },
+    "profile.summary": {
+      "en": "Architect and Senior BIM Coordinator specialized in interdisciplinary MEP/ARC modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in technical team coordination, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
+      "es": "Arquitecto y coordinador BIM especializado en modelado interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en dirección de equipos técnicos, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
+    },
+    "profile.location": {
+      "en": "Madrid, Spain",
+      "es": "Madrid, España"
+    },
+    "nav.role": {
+      "en": "SENIOR BIM COORDINATOR & ARCHITECT",
+      "es": "COORDINADOR BIM & ARQUITECTO"
+    },
+    "actions.downloadPdf": {
+      "en": "Download PDF",
+      "es": "Descargar PDF"
+    },
+    "actions.contact": {
+      "en": "Contact",
+      "es": "Contactar"
+    },
+    "actions.backToTop": {
+      "en": "Back to top",
+      "es": "Volver arriba"
+    },
+    "hero.available": {
+      "en": "ACTIVE · MADRID / AVAILABLE FOR COMPLEX PROJECTS",
+      "es": "ACTIVO · MADRID / DISPONIBLE PARA PROYECTOS SINGULARES"
+    },
+    "hero.profileTag": {
+      "en": "00 / PROFESSIONAL STATEMENT",
+      "es": "00 / DECLARACIÓN PROFESIONAL"
+    },
+    "metrics.experience": {
+      "en": "YEARS OF TECHNICAL TRACK RECORD",
+      "es": "AÑOS DE TRAYECTORIA TÉCNICA"
+    },
+    "metrics.coordination": {
+      "en": "CLASH DETECTION & COORDINATION",
+      "es": "COORDINACIÓN CLASH DETECTION"
+    },
+    "sections.experience": {
+      "en": "PROFESSIONAL EXPERIENCE",
+      "es": "EXPERIENCIA PROFESIONAL"
+    },
+    "sections.collabs": {
+      "en": "INFRASTRUCTURE & MAJOR COLLABORATIONS",
+      "es": "INFRAESTRUCTURAS & COLABORACIONES"
+    },
+    "sections.education": {
+      "en": "ACADEMIC BACKGROUND",
+      "es": "FORMACIÓN ACADÉMICA"
+    },
+    "sections.skills": {
+      "en": "BIM SOFTWARE & ECOSYSTEM",
+      "es": "SOFTWARE & ECOSISTEMA BIM"
+    },
+    "sections.certifications": {
+      "en": "OFFICIAL CERTIFICATIONS",
+      "es": "CERTIFICACIONES OFICIALES"
+    },
+    "skills.competencies": {
+      "en": "CORE COMPETENCIES",
+      "es": "COMPETENCIAS CLAVE"
+    },
+    "skills.languages": {
+      "en": "LANGUAGES",
+      "es": "IDIOMAS"
+    },
+    "labels.specialties": {
+      "en": "Specialties",
+      "es": "Especialidades"
+    },
+    "labels.tools": {
+      "en": "Tools",
+      "es": "Herramientas"
+    },
+    "labels.present": {
+      "en": "Present",
+      "es": "Actualidad"
+    },
+    "page.title": {
+      "en": "Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect",
+      "es": "Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect"
+    },
+    "hero.spec": {
+      "en": "(MEP / ARC)",
+      "es": "(MEP / ARC)"
+    },
+    "metrics.experience.value": {
+      "en": "07",
+      "es": "07"
+    },
+    "metrics.experience.desc": {
+      "en": "",
+      "es": "Modelado, coordinación interdisciplinar y gestión BIM en estudios y constructoras."
+    },
+    "metrics.iso": {
+      "en": "19650 WORKFLOWS",
+      "es": "19650 WORKFLOWS"
+    },
+    "metrics.iso.desc": {
+      "en": "",
+      "es": "Estandarización de procesos, BEP, auditoría y gestión documental en CDE (ACC)."
+    },
+    "metrics.coordination.desc": {
+      "en": "",
+      "es": "Resolución de interferencias en infraestructuras críticas, centros de datos y hospitales."
+    },
+    "metrics.auto": {
+      "en": "DYNAMO · LISP · AI TOOLS",
+      "es": "DYNAMO · LISP · AI TOOLS"
+    },
+    "metrics.auto.desc": {
+      "en": "",
+      "es": "Automatización de tareas repetitivas e integración de herramientas de inteligencia artificial."
+    },
+    "sections.education.sub": {
+      "en": "",
+      "es": "TITULACIONES UNIVERSITARIAS"
+    },
+    "sections.skills.sub": {
+      "en": "",
+      "es": "TECNOLOGÍAS DE MODELADO & AUTOMATIZACIÓN"
+    },
+    "sections.certifications.sub": {
+      "en": "",
+      "es": "ACREDITACIONES Y CURSOS ESPECIALIZADOS"
+    },
+    "sections.languages.sub": {
+      "en": "",
+      "es": "COMPETENCIA LINGÜÍSTICA"
+    },
+    "sections.collabs.sub": {
+      "en": "",
+      "es": "PROYECTOS SINGULARES DE GRAN ESCALA"
+    },
+    "sections.experience.sub": {
+      "en": "",
+      "es": "TRAYECTORIA EN COORDINACIÓN BIM, MODELADO MEP Y DIRECCIÓN"
+    },
+    "sections.projects": {
+      "en": "PROJECTS",
+      "es": "PROYECTOS"
+    },
+    "footer.copyright": {
+      "en": "© {año} · Personal Portfolio & Web CV",
+      "es": "© {año} · Personal Portfolio & Web CV"
+    },
+    "footer.hosting": {
+      "en": "Hosted on GitHub Pages · Source data in cv.json",
+      "es": "Hosted on GitHub Pages · Source data in cv.json"
+    },
+    "page.description": {
+      "en": "",
+      "es": "Adrian Sotolongo Rodríguez — Arquitecto y Coordinador BIM Sénior (MEP/ARQ). Especialista en Revit, Autodesk Construction Cloud (ACC), ISO 19650 y automatización con Dynamo y LISP."
+    }
+  },
+  "marquee": [
+    {
+      "en": "REVIT MEP & ARCHITECTURE",
+      "es": "REVIT MEP & ARCHITECTURE"
+    },
+    {
+      "en": "AUTODESK CONSTRUCTION CLOUD (ACC)",
+      "es": "AUTODESK CONSTRUCTION CLOUD (ACC)"
+    },
+    {
+      "en": "ISO 19650 COMPLIANCE",
+      "es": "ISO 19650 COMPLIANCE"
+    },
+    {
+      "en": "DYNAMO SCRIPTING & AUTOLISP",
+      "es": "DYNAMO SCRIPTING & AUTOLISP"
+    },
+    {
+      "en": "CLASH DETECTION & COORDINATION",
+      "es": "CLASH DETECTION & COORDINATION"
+    },
+    {
+      "en": "DATA CENTERS & HEALTHCARE",
+      "es": "DATA CENTERS & HEALTHCARE"
+    },
+    {
+      "en": "ROVI PHARMACEUTICAL PLANT",
+      "es": "ROVI PHARMACEUTICAL PLANT"
+    }
+  ],
+  "links": [
+    {
+      "label": "+34 613 087 100",
+      "url": "tel:+34613087100"
+    },
+    {
+      "label": "adriso94yo@gmail.com",
+      "url": "mailto:adriso94yo@gmail.com"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/adrian-sotolongo-rodr%C3%ADguez-344a32196/"
+    },
+    {
+      "label": "Página Web",
+      "url": "https://adriso94yo.github.io"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/adriso94yo"
+    }
+  ],
   "files": {
     "cv_en": "files/cv-en.pdf",
     "cv_es": "files/cv-es.pdf"
   },
   "skills": [
+    "Leadership",
+    "Teamwork",
+    "Clash Detection",
+    "ISO 19650 Workflows",
+    "Interdisciplinary Coordination",
+    "Dynamo Scripting",
+    "LISP Automation",
+    "Creative Problem Solving",
+    "Adaptable",
+    "Productive & Dedicated"
+  ],
+  "skills_es": [
     "Leadership",
     "Teamwork",
     "Clash Detection",
@@ -60,12 +294,24 @@
   ],
   "languages": {
     "en": [
-      { "name": "Spanish", "level": "Native" },
-      { "name": "English", "level": "Intermediate" }
+      {
+        "name": "Spanish",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Intermediate"
+      }
     ],
     "es": [
-      { "name": "Español", "level": "Nativo" },
-      { "name": "Inglés", "level": "Intermedio" }
+      {
+        "name": "Español",
+        "level": "Nativo"
+      },
+      {
+        "name": "Inglés",
+        "level": "Intermedio"
+      }
     ]
   },
   "experience": [
