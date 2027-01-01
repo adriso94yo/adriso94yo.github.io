@@ -429,12 +429,14 @@
       "paragraphs": {
         "en": [
           "Interdisciplinary BIM modeling and coordination (MEP) using Revit for residential, healthcare, office, and other project types.",
-          "Coordination and planning of teamwork, clash detection, system calculations, and organization and preparation of documentation in accordance with ISO 19650.",
+          "Technical coordination of MEP systems with each other and with structure and architecture, clash detection, system calculations, and organization and preparation of documentation in accordance with ISO 19650.",
+          "Contribution to the company's BIM standards and review of deliverables before final validation by the coordinator or BIM Manager.",
           "Development of Dynamo and LISP automations, achieving significant time savings in repetitive processes, and integration of AI tools (Gemini, NotebookLM) to optimize team productivity."
         ],
         "es": [
           "Modelado y coordinación BIM interdisciplinar (MEP) con Revit para proyectos residenciales, sanitarios, de oficinas y otros usos.",
-          "Coordinación y planificación del trabajo en equipo, detección de interferencias, cálculos de instalaciones y organización de documentación conforme a ISO 19650.",
+          "Coordinación técnica de las instalaciones entre sí y con estructura y arquitectura, detección de interferencias, cálculos de instalaciones y organización de documentación conforme a ISO 19650.",
+          "Participación en los estándares BIM de la empresa y revisión de los entregables antes de la validación final del coordinador o BIM Manager.",
           "Desarrollo de automatizaciones con Dynamo y LISP para agilizar tareas repetitivas e integración de herramientas de IA (Gemini, NotebookLM) para mejorar la productividad del equipo."
         ]
       },
