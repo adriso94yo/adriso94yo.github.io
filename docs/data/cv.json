@@ -435,8 +435,12 @@
         ]
       },
       "achievements": {
-        "en": [],
-        "es": []
+        "en": [
+          "Created 13 automation tools for Revit on own initiative, saving an estimated 35 hours per project."
+        ],
+        "es": [
+          "Creación por iniciativa propia de 13 herramientas de automatización para Revit, con un ahorro estimado de 35 horas por proyecto."
+        ]
       },
       "specialties": "HVAC, FP, PLB, SAN, ELEC, VENT, POOL",
       "tools": "Revit, Dynamo, AutoCAD, EasyDuct, ACC, Autodesk Forma, BimVision, Presto (Cost-it), Google Suite, Gemini, NotebookLM, Antigravity"
