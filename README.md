@@ -36,7 +36,7 @@ adriso94yo.github.io/
 
 ## 🔄 Datos desde Notion
 
-La información de la web se edita en la página de Notion **CV y Portafolio · Adrian Sotolongo Rodríguez**. Cada 8 horas, el flujo `.github/workflows/sync-notion.yml` lee esa página, actualiza `docs/data/cv.json` y publica la web si algo ha cambiado. Solo se publican las filas con la casilla **Mostrar en web** marcada.
+La información de la web se edita en la página de Notion **CV y Portafolio · Adrian Sotolongo Rodríguez**. Cada 8 horas (00:00, 08:00 y 16:00, hora de Madrid), el flujo `.github/workflows/sync-notion.yml` lee esa página, actualiza `docs/data/cv.json` y publica la web si algo ha cambiado. Solo se publican las filas con la casilla **Mostrar en web** marcada.
 
 **Activarlo (una sola vez):**
 1. Crea una conexión interna en <https://app.notion.com/developers/connections>, con permiso de solo lectura de contenido.
