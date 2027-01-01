@@ -434,6 +434,10 @@
           "Desarrollo de automatizaciones con Dynamo y LISP para agilizar tareas repetitivas e integración de herramientas de IA (Gemini, NotebookLM) para mejorar la productividad del equipo."
         ]
       },
+      "achievements": {
+        "en": [],
+        "es": []
+      },
       "specialties": "HVAC, FP, PLB, SAN, ELEC, VENT, POOL",
       "tools": "Revit, Dynamo, AutoCAD, EasyDuct, ACC, Autodesk Forma, BimVision, Presto (Cost-it), Google Suite, Gemini, NotebookLM, Antigravity"
     },
@@ -462,6 +466,10 @@
           "Elaboración y edición de planos de infraestructuras deportivas, accesos y zonas logísticas como parte de la planificación de los Juegos Olímpicos de 2026."
         ]
       },
+      "achievements": {
+        "en": [],
+        "es": []
+      },
       "specialties": "",
       "tools": "AutoCAD, BricsCAD, Google Sheets, GIS"
     },
@@ -488,6 +496,14 @@
         ],
         "es": [
           "Modelado, coordinación y preparación de documentación BIM y CAD para distintas empresas, entre ellas Modelical, GYGSA, EDIFESA y SENER (Quark), en proyectos de centros de datos, hospitales, presas y edificios residenciales."
+        ]
+      },
+      "achievements": {
+        "en": [
+          "Contributed to 7 projects for 4 companies: 2 data centers, 3 hospitals, 1 dam, and 1 student residence."
+        ],
+        "es": [
+          "Participación en 7 proyectos para 4 empresas: 2 centros de datos, 3 hospitales, 1 presa y 1 residencia de estudiantes."
         ]
       },
       "specialties": "HVAC, FP, PLB, SAN, ELEC",
@@ -518,6 +534,10 @@
           "Participación en el diseño y coordinación BIM junto con EIFFAGE en un proyecto de planta farmacéutica. Elaboración de planos As-Built, mediciones de materiales y organización de esquemas y etiquetado técnico en documentación y obra."
         ]
       },
+      "achievements": {
+        "en": [],
+        "es": []
+      },
       "specialties": "HVAC, FP, PLB, SAN, ELEC",
       "tools": "Revit, AutoCAD, Google Suite, ACC, Autodesk Viewer"
     },
@@ -545,6 +565,10 @@
         "es": [
           "Elaboración de planos CAD para la planificación de eventos de los Juegos Olímpicos de París 2024, exportados a una plataforma SIG para su georreferenciación."
         ]
+      },
+      "achievements": {
+        "en": [],
+        "es": []
       },
       "specialties": "",
       "tools": "AutoCAD, BricsCAD, Google Sheets, GIS"
@@ -574,6 +598,10 @@
           "Apoyo en la implantación BIM mediante creación de modelos, mediciones de materiales y estudios de costes para demostrar sus ventajas."
         ]
       },
+      "achievements": {
+        "en": [],
+        "es": []
+      },
       "specialties": "ARCH",
       "tools": "Revit, AutoCAD, Google Suite, MS Office, ACC, Autodesk Viewer, Presto"
     },
@@ -601,6 +629,10 @@
         "es": [
           "Modelado, diseño y elaboración de planos y documentación para proyectos arquitectónicos, incluidos edificios residenciales, oficinas e instalaciones industriales."
         ]
+      },
+      "achievements": {
+        "en": [],
+        "es": []
       },
       "specialties": "ARCH, PLB, SAN",
       "tools": "Revit, ArchiCAD, AutoCAD, Google Suite, MS Office, ACC, Autodesk Viewer, BIMx"

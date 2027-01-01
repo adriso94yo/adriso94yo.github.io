@@ -15,6 +15,8 @@
       'nav.education': 'Formación',
       'nav.skills': 'Competencias',
       'actions.downloadPdf': 'Descargar PDF',
+      'actions.creatingPdf': 'Creando PDF…',
+      'actions.pdfError': 'No se pudo crear. Reintentar',
       'actions.contact': 'Contactar',
       'actions.backToTop': 'Volver arriba',
       'hero.available': 'ACTIVO · MADRID / DISPONIBLE PARA PROYECTOS SINGULARES',
@@ -46,6 +48,8 @@
       'nav.education': 'Education',
       'nav.skills': 'Skills',
       'actions.downloadPdf': 'Download PDF',
+      'actions.creatingPdf': 'Creating PDF…',
+      'actions.pdfError': 'Could not create it. Retry',
       'actions.contact': 'Contact',
       'actions.backToTop': 'Back to top',
       'hero.available': 'ACTIVE · MADRID / AVAILABLE FOR COMPLEX PROJECTS',
@@ -149,16 +153,6 @@
     document.getElementById('btn-lang-es')?.classList.toggle('active', currentLang === 'es');
     document.getElementById('btn-lang-en')?.classList.toggle('active', currentLang === 'en');
 
-    // Update PDF Download Link
-    const pdfBtn = document.getElementById('btn-download-pdf');
-    if (pdfBtn && cvData.files) {
-      const targetPdf = (currentLang === 'es' ? cvData.files.cv_es : cvData.files.cv_en) || cvData.files.cv_en;
-      pdfBtn.setAttribute('href', targetPdf);
-      // Plain ASCII file name, which every browser and job portal accepts
-      const name = (cvData.profile?.name || '').normalize('NFD').replace(/[^\x20-\x7e]/g, '').trim().replace(/\s+/g, '-');
-      pdfBtn.setAttribute('download', `CV-${name}-${currentLang.toUpperCase()}.pdf`);
-    }
-
     // Render Profile Header
     const prof = cvData.profile || {};
     document.getElementById('profile-name').textContent = prof.name || 'ADRIAN SOTOLONGO';
@@ -180,6 +174,49 @@
 
     // Re-bind interactive observers
     observeRevealElements();
+  }
+
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = src;
+      script.onload = resolve;
+      script.onerror = () => {
+        script.remove();
+        reject(new Error(`No se pudo cargar ${src}`));
+      };
+      document.head.appendChild(script);
+    });
+  }
+
+  async function fetchCv() {
+    const res = await fetch('data/cv.json', { cache: 'no-cache' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  }
+
+  // The PDF is built in the browser on each click, from the data published at that moment
+  async function downloadPdf() {
+    const btn = document.getElementById('btn-download-pdf');
+    const label = btn.querySelector('[data-i18n]');
+    const lang = currentLang;
+    btn.disabled = true;
+    label.textContent = getText('actions.creatingPdf');
+    let result = 'actions.downloadPdf';
+    try {
+      if (!window.pdfMake) await loadScript('vendor/pdfmake.min.js');
+      if (!window.createCvPdf) await loadScript('js/cv-pdf.js');
+      const cv = await fetchCv();
+      // Plain ASCII file name, which every browser and job portal accepts
+      const name = (cv.profile?.name || '').normalize('NFD').replace(/[^\x20-\x7e]/g, '').trim().replace(/\s+/g, '-');
+      const pdf = await window.createCvPdf(cv, lang);
+      await pdf.download(`CV-${name}-${lang.toUpperCase()}.pdf`);
+    } catch (err) {
+      console.error('Error creando el PDF:', err);
+      result = 'actions.pdfError';
+    }
+    btn.disabled = false;
+    label.textContent = getText(result);
   }
 
   // Only http(s), mailto and tel links are rendered
@@ -374,6 +411,10 @@
         paragraphsHtml = pList.map(p => `<p>${esc(p)}</p>`).join('');
       }
 
+      // Achievements with figures, shown first and in bold
+      const achievementsHtml = (job.achievements?.[currentLang] || [])
+        .map(a => `<p class="exp-achievement">${esc(a)}</p>`).join('');
+
       // Specialties
       const specLine = job.specialties ? `
         <div class="tech-spec-row">
@@ -405,7 +446,7 @@
           </div>
 
           <div class="exp-bullet-list">
-            ${paragraphsHtml}
+            ${achievementsHtml}${paragraphsHtml}
           </div>
 
           ${(specLine || toolsLine) ? `
@@ -522,6 +563,8 @@
     document.getElementById('btn-lang-es')?.addEventListener('click', () => switchLang('es'));
     document.getElementById('btn-lang-en')?.addEventListener('click', () => switchLang('en'));
 
+    document.getElementById('btn-download-pdf')?.addEventListener('click', downloadPdf);
+
     // Event listeners: Theme
     document.getElementById('btn-theme-dark')?.addEventListener('click', () => applyTheme('dark'));
     document.getElementById('btn-theme-light')?.addEventListener('click', () => applyTheme('light'));
@@ -540,9 +583,7 @@
     observeRevealElements();
 
     try {
-      const res = await fetch('data/cv.json', { cache: 'no-cache' });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      cvData = await res.json();
+      cvData = await fetchCv();
       render();
     } catch (err) {
       console.error('Error cargando data/cv.json:', err);

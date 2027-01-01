@@ -13,12 +13,12 @@ adriso94yo.github.io/
 │   ├── css/
 │   │   └── styles.css      # Estilos web
 │   ├── js/
-│   │   └── app.js          # Renderizado dinámico, selector ES/EN y descargas
+│   │   ├── app.js          # Renderizado dinámico y selector ES/EN
+│   │   └── cv-pdf.js       # Creación del CV en PDF al pulsar el botón
 │   ├── data/
 │   │   └── cv.json         # Fuente única de datos (bilingüe)
-│   ├── files/
-│   │   ├── cv-en.pdf       # Curriculum descargable en inglés
-│   │   └── cv-es.pdf       # Curriculum descargable en español
+│   ├── files/              # PDF antiguos, que la web ya no usa
+│   ├── fonts/, vendor/     # Fuente y librería del PDF
 │   └── images/             # Fotografías y capturas de proyectos
 │
 ├── editor/                 # Aplicación local del propietario (NO publicada en la web)
@@ -48,7 +48,6 @@ La información de la web se edita en la página de Notion **CV y Portafolio · 
 - Los cambios hechos en `cv.json` a mano o con el editor local se pierden en la siguiente actualización. Haz los cambios en Notion.
 - No cambies los nombres de las columnas de Notion ni los valores de **Clave web**.
 - Cada texto tiene una columna por idioma. Si falta la traducción, la web muestra el texto en el otro idioma.
-- Si los datos cambian, también se regeneran los dos PDF del CV.
 - GitHub puede pausar las actualizaciones automáticas si el repositorio pasa 60 días sin actividad. Se reactivan en la pestaña **Actions**.
 
 ---
@@ -99,12 +98,12 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## 📄 Exportación a PDF
 
-El botón **Descargar PDF** de la web descarga el CV en el idioma elegido: `docs/files/cv-es.pdf` o `docs/files/cv-en.pdf`. `scripts/build-pdf.mjs` genera los dos desde `cv.json`, con texto seleccionable, todos los enlaces activos y un enlace y un QR al CV digital.
+El botón **Descargar PDF** crea el CV en el navegador en el momento de pulsarlo, en el idioma elegido y con los datos publicados en `cv.json`. El resultado tiene texto seleccionable, todos los enlaces activos y un enlace y un QR al CV digital.
 
-- Se regeneran solos cuando la lectura de Notion trae algún cambio. Con **Run workflow** se generan siempre.
-- No edites los PDF a mano: la siguiente generación los sustituye. El diseño está en `scripts/build-pdf.mjs`.
-- Para generarlos en local hace falta Chrome: `node scripts/build-pdf.mjs`. Si no se llama `google-chrome`, indica su ruta en `CHROME_PATH`.
-- Si cambia la dirección de la web, hay que actualizar `WEB` en ese archivo y los dos QR de `scripts/pdf/`.
+- El diseño está en `docs/js/cv-pdf.js`. Usa [pdfmake](https://pdfmake.org) 0.3.17 (`docs/vendor/`) y la fuente Inter (`docs/fonts/`), que solo se cargan al pulsar el botón.
+- Las columnas **Logros (ES)** y **Logros (EN)** de la tabla Experiencia de Notion admiten un logro por línea. Salen en negrita en la web y en el PDF.
+- Un cambio en Notion llega al PDF cuando llega a la web: con la siguiente lectura o con **Run workflow**.
+- Si cambia la dirección de la web, hay que actualizar `WEB` en `docs/js/cv-pdf.js`.
 
 ---
 
