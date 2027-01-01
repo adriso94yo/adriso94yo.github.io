@@ -9,7 +9,7 @@
   // Architectural UI Dictionary
   const UI_TEXT = {
     es: {
-      'nav.role': 'COORDINADOR BIM & ARQUITECTO',
+      'nav.role': 'ARQUITECTO · COORDINACIÓN Y DESARROLLO BIM',
       'nav.experience': 'Experiencia',
       'nav.projects': 'Proyectos',
       'nav.education': 'Formación',
@@ -39,10 +39,10 @@
       'a11y.theme': 'Selector de tema',
       'a11y.dark': 'Modo oscuro',
       'a11y.light': 'Modo claro',
-      'page.title': 'Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect'
+      'page.title': 'Adrian Sotolongo Rodríguez · Arquitecto, coordinación y desarrollo BIM'
     },
     en: {
-      'nav.role': 'SENIOR BIM COORDINATOR & ARCHITECT',
+      'nav.role': 'ARCHITECT · BIM COORDINATION & DEVELOPMENT',
       'nav.experience': 'Experience',
       'nav.projects': 'Projects',
       'nav.education': 'Education',
@@ -78,7 +78,7 @@
       'a11y.theme': 'Theme selector',
       'a11y.dark': 'Dark mode',
       'a11y.light': 'Light mode',
-      'page.title': 'Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect'
+      'page.title': 'Adrian Sotolongo Rodríguez · Architect, BIM Coordination & Development'
     }
   };
 

@@ -2,16 +2,16 @@
   "profile": {
     "name": "Adrian Sotolongo Rodríguez",
     "title": {
-      "en": "Architect & Senior BIM Coordinator",
-      "es": "Arquitecto y Coordinador BIM Sénior"
+      "en": "Architect | MEP BIM Coordination & BIM Tool Development",
+      "es": "Arquitecto | Coordinación BIM MEP y desarrollo de herramientas BIM"
     },
     "headline": {
-      "en": "Senior BIM Coordinator (MEP/ARC) | Revit & ACC | ISO 19650 | Dynamo & LISP Automation",
-      "es": "Coordinador BIM sénior (MEP/ARQ) | Revit y ACC | ISO 19650 | Automatización Dynamo y LISP"
+      "en": "ISO 19650 | Revit & ACC | BIM & CAD Automation with Dynamo and LISP",
+      "es": "ISO 19650 | Revit y ACC | Automatización BIM y CAD con Dynamo y LISP"
     },
     "summary": {
-      "en": "Architect and Senior BIM Coordinator specialized in interdisciplinary MEP/ARC modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in technical team coordination, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
-      "es": "Arquitecto y coordinador BIM especializado en modelado interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en dirección de equipos técnicos, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
+      "en": "Architect specialized in interdisciplinary MEP/ARC BIM coordination and modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in the technical coordination of building disciplines, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
+      "es": "Arquitecto especializado en coordinación y modelado BIM interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en coordinación técnica de especialidades, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
     },
     "email": "adriso94yo@gmail.com",
     "phone": "+34 613 087 100",
@@ -27,16 +27,16 @@
       "es": "Adrian Sotolongo Rodríguez"
     },
     "profile.title": {
-      "en": "Architect & Senior BIM Coordinator",
-      "es": "Arquitecto y Coordinador BIM Sénior"
+      "en": "Architect | MEP BIM Coordination & BIM Tool Development",
+      "es": "Arquitecto | Coordinación BIM MEP y desarrollo de herramientas BIM"
     },
     "profile.headline": {
-      "en": "Senior BIM Coordinator (MEP/ARC) | Revit & ACC | ISO 19650 | Dynamo & LISP Automation",
-      "es": "Coordinador BIM sénior (MEP/ARQ) | Revit y ACC | ISO 19650 | Automatización Dynamo y LISP"
+      "en": "ISO 19650 | Revit & ACC | BIM & CAD Automation with Dynamo and LISP",
+      "es": "ISO 19650 | Revit y ACC | Automatización BIM y CAD con Dynamo y LISP"
     },
     "profile.summary": {
-      "en": "Architect and Senior BIM Coordinator specialized in interdisciplinary MEP/ARC modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in technical team coordination, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
-      "es": "Arquitecto y coordinador BIM especializado en modelado interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en dirección de equipos técnicos, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
+      "en": "Architect specialized in interdisciplinary MEP/ARC BIM coordination and modeling with Revit and Autodesk Construction Cloud (ACC). Experienced in the technical coordination of building disciplines, clash detection, ISO 19650 workflows, and developing advanced Dynamo and LISP automations to optimize engineering and architectural processes.",
+      "es": "Arquitecto especializado en coordinación y modelado BIM interdisciplinar MEP/ARQ con Revit y Autodesk Construction Cloud (ACC). Experiencia en coordinación técnica de especialidades, detección de interferencias, flujos de trabajo según ISO 19650 y desarrollo de automatizaciones avanzadas con Dynamo y LISP para la optimización de procesos de ingeniería y arquitectura."
     },
     "profile.location": {
       "en": "Madrid, Spain",
@@ -147,8 +147,8 @@
       "es": "PROYECTOS"
     },
     "nav.role": {
-      "en": "SENIOR BIM COORDINATOR & ARCHITECT",
-      "es": "COORDINADOR BIM & ARQUITECTO"
+      "en": "ARCHITECT · BIM COORDINATION & DEVELOPMENT",
+      "es": "ARQUITECTO · COORDINACIÓN Y DESARROLLO BIM"
     },
     "footer.copyright": {
       "en": "© {año} · Personal Portfolio & Web CV",
@@ -183,12 +183,12 @@
       "es": "Actualidad"
     },
     "page.title": {
-      "en": "Adrian Sotolongo Rodríguez · Senior BIM Coordinator & Architect",
-      "es": "Adrian Sotolongo Rodríguez · Coordinador BIM Sénior y Arquitecto"
+      "en": "Adrian Sotolongo Rodríguez · Architect, BIM Coordination & Development",
+      "es": "Adrian Sotolongo Rodríguez · Arquitecto, coordinación y desarrollo BIM"
     },
     "page.description": {
-      "en": "Adrian Sotolongo Rodríguez — Architect and Senior BIM Coordinator (MEP/ARC). Specialist in Revit, Autodesk Construction Cloud (ACC), ISO 19650, and automation with Dynamo and LISP.",
-      "es": "Adrian Sotolongo Rodríguez — Arquitecto y Coordinador BIM Sénior (MEP/ARQ). Especialista en Revit, Autodesk Construction Cloud (ACC), ISO 19650 y automatización con Dynamo y LISP."
+      "en": "Adrian Sotolongo Rodríguez — Architect specialized in BIM coordination (MEP/ARC). Revit, Autodesk Construction Cloud (ACC), ISO 19650, and BIM and CAD automation with Dynamo and LISP.",
+      "es": "Adrian Sotolongo Rodríguez — Arquitecto especializado en coordinación BIM (MEP/ARQ). Revit, Autodesk Construction Cloud (ACC), ISO 19650 y automatización BIM y CAD con Dynamo y LISP."
     }
   },
   "marquee": [

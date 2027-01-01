@@ -115,7 +115,8 @@ window.createCvPdf = async function (cv, lang) {
             width: '*',
             stack: [
               { text: name.toUpperCase(), font: 'Display', bold: true, fontSize: 21, color: '#111111', lineHeight: 1 },
-              { text: text('profile.title'), font: 'Display', fontSize: 12.5, color: '#555555', margin: [0, 2, 0, 6] },
+              { text: text('profile.title'), font: 'Display', fontSize: 12.5, color: '#555555', margin: [0, 2, 0, 1] },
+              { text: text('profile.headline'), bold: true, color: '#333333', margin: [0, 0, 0, 5] },
               // El enlace a la propia web ya aparece destacado como CV digital
               {
                 text: join([
